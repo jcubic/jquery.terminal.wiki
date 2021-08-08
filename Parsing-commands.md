@@ -2,8 +2,8 @@ The most flexible way to use jQuery Terminal is to use function as interpreter (
 
 ```javascript
 $('body').terminal(function(command) {
-   // your own parser command is everything
-   // that users type into terminal after he presses enter
+   // your own parser, the command is everything
+   // that users types into terminal and press enter
 });
 ```
 
