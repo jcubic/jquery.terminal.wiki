@@ -1,4 +1,15 @@
-You can parse and process commands with options like in the *Linux* command line or any other shell.
+The most flexible way to use jQuery Terminal is to use function as interpreter (first argument) and do all the parsing yourself.
+
+```javascript
+$('body').terminal(function(command) {
+   // your own parser command is everything
+   // that users type into terminal after he presses enter
+});
+```
+
+With this, you can use any parser that is out there. Most common languages have their implementation in JavaScript. Example languages can be found in [In The wild section](https://terminal.jcubic.pl/examples.php#wild) of Examples.
+
+The rest of the article shows how to parse commands like those in *Linux* command line or any other *Unix shell*.
 If you're using a function as an interpreter, you can parse the commands to split the command into arguments.
 
 There are two pairs of functions:
@@ -27,7 +38,7 @@ x_arguments functions will create an array from the arguments splitted on space.
 
 The processing can handle spaces inside regular expressions and strings.
 
-Another function was added in version *1.17.0*: `$.terminal.parse_options`. It parses the arguments and accepts two parameters either a string or an array and an object with options. Right now, there is only one option available which is `boolean`. It should be an array of strings, to indicate options that don't have argument.
+Another function was added in version *1.17.0*: `$.terminal.parse_options`. It parses the arguments and accepts two parameters either a string or an array and an object with options. Right now, there is only one option available which is `boolean`. It should be an array of strings, to indicate options that don't have an argument.
 
 `parse_options` is very simple and is very similar to [yargs parser](https://www.npmjs.com/package/yargs-parse). It returns an object with a field `_`as an array for the "free" options and each said "free" options is saved as a key with value set to `true`. The other options appear as key with their value as string:
 
