@@ -86,15 +86,24 @@ Available tags:
 
 To see how it works see this [CodePen demo](https://codepen.io/jcubic/pen/poPZGqe).
 
-## TODO
+## Pipe
+See [CodePen Demo](https://codepen.io/jcubic/pen/vYLvvXx)
 
-### Echo without newline
-### Pipe
-### Autocomplete menu
-### Emoji
+## Autocomplete menu
+See [CodePen Demo](https://codepen.io/jcubic/pen/MJyYEx)
+
+## Emoji
 
 On systems that don't support emoji on the system level (like Windows 10).
+See [CodePen Demo](https://codepen.io/jcubic/pen/qPVMPg)
+
+## Unix Formatting
+See [[Formatting-and-Syntax-Highlighting#ansi-escape-codes]]
+
+
+## TODO
 
 ### Dterm
-### Unix Formatting
+jQuery UI dialog
+
 
