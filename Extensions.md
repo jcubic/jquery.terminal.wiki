@@ -72,6 +72,20 @@ See [[Forms]]
 ## Prism
 See [[Formatting-and-Syntax-Highlighting#syntax-highlighting]]
 
+## XML Formatting
+XML formatting is defined in [xml_formatting.js](https://cdn.jsdelivr.net/npm/jquery.terminal/js/xml_formatting.js) file. You can import it using CDN or any other method described in [[Getting Started]] Guide.
+
+After you include the file you have access to XML-like syntax to format the text.
+Available tags:
+* all CSS colors have their tags, for example `<rebeccapurple>...</rebeccapurple>`.
+* `<img src=".." alt=".."/>` tag with `src` and optional `alt` attribute.
+* `<link>` with `<a>` alias
+* `<wide>` with optional `spacing` that (it need to be in units e.g. `px`).
+* `<large>` with `<big>` alias with optional `size` operty that is the same `--size` css variable.
+* style tags `<bold>`, `<overline>`, `<strike>`, `<underline>`, `<glow>` and `<italic>` (italic and bold have alias `<i>` and `<b>`).
+
+To see how it works see this [CodePen demo](https://codepen.io/jcubic/pen/poPZGqe).
+
 ## TODO
 
 ### Echo without newline
@@ -83,4 +97,4 @@ On systems that don't support emoji on the system level (like Windows 10).
 
 ### Dterm
 ### Unix Formatting
-### XML Formatting
+
