@@ -66,9 +66,14 @@ See [CodePen demo](https://codepen.io/jcubic/pen/LYygzby?editors=0010)
 ## Animation
 See [[Animation]]
 
+## Forms
+See [[Forms]]
+
+## Prism
+See [[Formatting-and-Syntax-Highlighting#syntax-highlighting]]
+
 ## TODO
 
-### Prism
 ### Echo without newline
 ### Pipe
 ### Autocomplete menu
