@@ -175,7 +175,7 @@ The main function for displaying the content of the terminal is the `echo` metho
 
 * Display of Columns if you echo an array of strings.
 * Echo of Promises.
-* `renderHandler` and any objects see [React and Canvas inside jQuery Terminal](https://codepen.io/jcubic/pen/mddwRzE)
+* `renderHandler` and any objects see Demo [React and Canvas inside jQuery Terminal](https://codepen.io/jcubic/pen/mddwRzE)
 * [[Formatting and Syntax Highlighting]].
 * [[Chinese and Japanese character support]].
 * [[Invoking Commands and terminal methods from Server]].
