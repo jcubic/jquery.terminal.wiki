@@ -174,7 +174,8 @@ Details can be found in [[Tab-completion]] page.
 The main function for displaying the content of the terminal is the `echo` method. It has a lot of advanced functions.
 
 * Display of Columns if you echo an array of strings.
-* Echo of Promise or [[Function that can react to the size of the terminal|Mobile-Web-Terminal#responsive-text]].
+* Echo of Promises.
+* `renderHandler` and any objects see [React and Canvas inside jQuery Terminal](https://codepen.io/jcubic/pen/mddwRzE)
 * [[Formatting and Syntax Highlighting]].
 * [[Chinese and Japanese character support]].
 * [[Invoking Commands and terminal methods from Server]].
@@ -187,5 +188,3 @@ The main function for displaying the content of the terminal is the `echo` metho
 * Using Web Worker for ANSI ART rendering (see example [bookmarklet](https://github.com/jcubic/terminal-bookmarks/blob/master/16colors.js))
 * [Drawing ANSI Art](https://codepen.io/jcubic/pen/pxdxmN?editors=0010)
 * Preprocess ANSI with executable
-* renderHandler
-  * React inside jQuery Terminal & Canvas, see [Codepen demo](https://codepen.io/jcubic/pen/mddwRzE)
