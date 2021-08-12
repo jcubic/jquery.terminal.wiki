@@ -31,7 +31,7 @@ term.typing(<type>, <delay>, <string>, options);
 
 ## Disabling interactive mode
 By default, if you run single animation it will display the key down event (that is base for all interactivity).
-But if you do a longer animation sequence (e.g. using delay in between animations) you should disable key events.
+But if you do a longer animation sequence (e.g. using delay in between animations) you should disable key events yourself.
 The easiest way is to use this pattern:
 
 ```javascript
