@@ -5,7 +5,7 @@
 5. [[Webpack and Babel]]
 6. [[Shortcuts]]
 7. [[Saving State]]
-8. [[Mobile Web Terminal]]
+8. [[Mobile Web Terminal and Responsive Text]]
 9. [[Extensions]]
 
 ## Interpreter
