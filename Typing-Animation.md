@@ -29,4 +29,6 @@ term.typing(<type>, <delay>, <string>, options);
 * **echo** animation as the name suggests animate the string that is echo into the terminal.
 * **enter** animation is an animation of entering the command and pressing enter, it uses the current prompt as a prefix after the animation starts. Enter animation doesn't have a higher-level counterpart.
 
-To see examples of typing animation see [Trinity Matrix Nmap sequence animation](https://codepen.io/jcubic/pen/eYWybyM) demo.
+To see examples of typing animation see demos:
+* [Trinity Matrix Nmap sequence animation](https://codepen.io/jcubic/pen/eYWybyM)
+* [Matrix: follow white rabbit animation](https://codepen.io/jcubic/pen/QWvobpa)
