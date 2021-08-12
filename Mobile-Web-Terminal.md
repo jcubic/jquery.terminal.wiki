@@ -1,5 +1,14 @@
 jQuery Terminal works out of the box on mobile. Be sure to not use examples that may hang around somewhere that use onBlur event function and return false. This will prevent the keyboard on mobile from popup because it will keep the terminal in focus and on mobile the terminal has to be disabled on init so you can activate it with a finger tap.
 
+
+```diff
+  $('body').terminal(..., {
+-     onBlur: function() {
+-         return false;
+-     }
+  });
+```
+
 ### Responsive font size:
 
 You can use this responsive CSS to make the size of the terminal change to make to fit into the screen:
