@@ -27,4 +27,4 @@ term.echo(function() {
 
 You can return a string, an array of strings, or a Promise of them.
 
-You can see how this works in [Pipe demo](https://codepen.io/jcubic/pen/vYLvvXx?editors=0110).
+You can see how this works in [Pipe demo](https://codepen.io/jcubic/pen/vYLvvXx?editors=0110) or [Responsive Figlet Demo](https://codepen.io/jcubic/pen/jOWvENE).
