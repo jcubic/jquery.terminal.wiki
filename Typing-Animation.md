@@ -29,6 +29,31 @@ term.typing(<type>, <delay>, <string>, options);
 * **echo** animation as the name suggests animate the string that is echo into the terminal.
 * **enter** animation is an animation of entering the command and pressing enter, it uses the current prompt as a prefix after the animation starts. Enter animation doesn't have a higher-level counterpart.
 
+## Disabling interactive mode
+By default, if you run single animation it will display the keydown event (that is base for all interactivity).
+But if you do longer animation sequence (e.g. using delay in between animations) you should disable key events.
+The easiest is use this pattern:
+
+```javascript
+let animation;
+const term = $('body').terminal(function(command) {
+}, {
+    keydown: () => animation ? false : undefined
+});
+```
+When the animation starts set:
+
+```javascript
+animation = true;
+```
+when the animation ends set:
+
+```javascript
+animation = false
+```
+
+This will make sure that you will not end up with a broken state when animation and interactive mode (like echo or prompt that is used internally for animation) don't overlap on each other.
+
 To see examples of typing animation see demos:
 * [Matrix: Trinity nmap sequence animation](https://codepen.io/jcubic/pen/eYWybyM)
 * [Matrix: follow white rabbit animation](https://codepen.io/jcubic/pen/QWvobpa)
