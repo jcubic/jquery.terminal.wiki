@@ -30,9 +30,9 @@ term.typing(<type>, <delay>, <string>, options);
 * **enter** animation is an animation of entering the command and pressing enter, it uses the current prompt as a prefix after the animation starts. Enter animation doesn't have a higher-level counterpart.
 
 ## Disabling interactive mode
-By default, if you run single animation it will display the keydown event (that is base for all interactivity).
-But if you do longer animation sequence (e.g. using delay in between animations) you should disable key events.
-The easiest is use this pattern:
+By default, if you run single animation it will display the key down event (that is base for all interactivity).
+But if you do a longer animation sequence (e.g. using delay in between animations) you should disable key events.
+The easiest way is to use this pattern:
 
 ```javascript
 let animation;
