@@ -103,6 +103,8 @@ invoked, it can be another object that creates a nested interpreter (for example
 that accept SQL commands) or it can be a string that creates a nested interpreter
 from JSON-RPC service.
 
+> By default when using objects the arguments are parsed, so a number like strings are real numbers, regular expressions are regexes and true/false are real values. To disable this behavior use option: `processArguments: false`.
+
 ```javascript
 var stack = [];
 $('body').terminal({
