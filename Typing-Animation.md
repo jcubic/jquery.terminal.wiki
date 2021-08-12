@@ -52,7 +52,7 @@ when the animation ends set:
 animation = false
 ```
 
-This will make sure that you will not end up with a broken state when animation and interactive mode (like echo or prompt that is used internally for animation) don't overlap on each other.
+This will ensure that you will not end up with a broken state when animation and interactive mode (like echo or prompt that is used internally for animations) overlap on each other.
 
 To see examples of typing animation see demos:
 * [Matrix: Trinity nmap sequence animation](https://codepen.io/jcubic/pen/eYWybyM)
