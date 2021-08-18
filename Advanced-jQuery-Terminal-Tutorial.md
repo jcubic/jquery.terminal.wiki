@@ -7,6 +7,7 @@
 7. [[Saving State]]
 8. [[Mobile Web Terminal and Responsive Text]]
 9. [[Extensions]]
+10. [[Style jQuery Terminal]]
 
 ## Interpreter
 
