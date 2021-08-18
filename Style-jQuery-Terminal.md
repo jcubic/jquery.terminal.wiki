@@ -16,6 +16,10 @@
 }
 ```
 
+You can change the size depending on the size of the terminal (browser window) using media queries.
+
+See [[Responsive Font Size|Mobile-Web-Terminal-and-Responsive-Text#responsive-font-size]]
+
 ## Style just cursor
 
 ```css
