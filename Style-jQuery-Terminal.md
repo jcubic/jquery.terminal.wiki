@@ -26,4 +26,5 @@
 
 ## Using custom properties with formatting
 You can use custom properties on a single piece of text that you render.
+
 See [[Formatting-and-Syntax-Highlighting#attribute-formatter]].
