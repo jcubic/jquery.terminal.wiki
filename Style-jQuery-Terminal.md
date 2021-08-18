@@ -25,6 +25,6 @@
 ```
 
 ## Using custom properties with formatting
-You can use custom properties on a single piece of text that you render.
+You can use custom properties on a single piece of text that you render using echo.
 
 See [[Attribute Formatter|Formatting-and-Syntax-Highlighting#attribute-formatter]].
