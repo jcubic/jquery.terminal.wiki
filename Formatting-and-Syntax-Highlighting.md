@@ -266,10 +266,11 @@ term.echo('<a href="https://terminal.jcubic.pl">jQuery Terminal</a>')
 ### Extension XML Formatter
 
 In version 2.28.0 xml_formatter was updated to allow to use better XML like syntax. Available tags (except CSS colors) are:
-
-```xml
+<!--
 <large size="<num>">text</large>
 <wide spacing="<num>.px">text</wide>
+-->
+```xml
 <img src="<URL>" alt="text"/>
 <bold>text</bold>
 <overline>text</overline>
@@ -280,7 +281,7 @@ In version 2.28.0 xml_formatter was updated to allow to use better XML like synt
 <link href="<URL>">text</link>
 ```
 
-There are also aliases: `b` for bold, `i` for italic, `a` for link, `big` for large.
+There are also aliases: `b` for bold, `i` for italic, `a` for link.
 
 See [Codepen demo](https://codepen.io/jcubic/pen/poPZGqe?editors=0110) how it can be used.
 
