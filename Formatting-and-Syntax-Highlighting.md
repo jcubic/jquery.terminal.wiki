@@ -267,6 +267,7 @@ term.echo('<a href="https://terminal.jcubic.pl">jQuery Terminal</a>')
 
 In version 2.28.0 xml_formatter was updated to allow to use better XML like syntax. Available tags (except CSS colors) are:
 <!--
+TODO: <font size="<num>" spacing="<num>.px">text</font>
 <large size="<num>">text</large>
 <wide spacing="<num>.px">text</wide>
 -->
@@ -281,9 +282,18 @@ In version 2.28.0 xml_formatter was updated to allow to use better XML like synt
 <link href="<URL>">text</link>
 ```
 
-There are also aliases: `b` for bold, `i` for italic, `a` for link.
+There are also aliases: `b` for bold, `i` for italic, `a` for a link.
 
-See [Codepen demo](https://codepen.io/jcubic/pen/poPZGqe?editors=0110) how it can be used.
+Using XML formatter is much better because it supports nesting like normal XML syntax. And you don't need to worry about XSS and escaping user-generated content.
+
+See [Basic XML formatter demo](https://codepen.io/jcubic/pen/poPZGqe?editors=0110).
+
+<!--
+
+in version 2.29.0 xml_formatter supports adding custom tags to the syntax.
+See [an example of adding figlet as new XML syntax](https://codepen.io/jcubic/pen/rNmXabx?editors=0010) that can be used with font tag that changes the size of ASCII Art.
+
+-->
 
 ### Formatting targets
 
@@ -313,3 +323,5 @@ $.terminal.new_formatter(function(string, options) {
    return string;
 });
 ```
+
+Limiting formetter to echo can be useful when you don't want users to type formatting (e.g. XML tags and format the code that is displayed on the terminal), but you may want formatters to be applied everywhere like with syntax highlighting where you want formatters to be in Command line and when you echo the text after you press enter. With formatters target, you have control over where you want your formatters to work.
