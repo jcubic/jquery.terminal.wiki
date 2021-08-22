@@ -42,7 +42,8 @@ You can see how this works in [Pipe demo](https://codepen.io/jcubic/pen/vYLvvXx?
 When you use formatted that changes size, example using [[XML Formatting|Formatting-and-Syntax-Highlighting#extension-xml-formatter]] `<font>` tag. You need to divide the cols() by the size factor.
 
 ```javascript
-const cols = this.cols() / 1.5
+const scale = 1.5;
+const cols = Math.floor(this.cols() / scale);
 ```
 
 See example in [Figlet XML tag demo](https://codepen.io/jcubic/pen/rNmXabx?editors=0010).
