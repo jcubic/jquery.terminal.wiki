@@ -277,6 +277,25 @@ NOTE: if you want to create an ASCII logo as greetings, you will need to escape 
 
 From version 2.10.0 you can return both string and promise that resolves to string from greetings. (promise was added in 2.9.0 and bug with returning string was fixed in 2.10.0).
 
+Another solution is to use `<template>` tag in HTML:
+
+```html
+<body>
+<template id="greetings">
+ _   _ _____ _     _     ___   __        _____  ____  _     ____  
+| | | | ____| |   | |   / _ \  \ \      / / _ \|  _ \| |   |  _ \ 
+| |_| |  _| | |   | |  | | | |  \ \ /\ / / | | | |_) | |   | | | |
+|  _  | |___| |___| |__| |_| |   \ V  V /| |_| |  _ <| |___| |_| |
+|_| |_|_____|_____|_____\___/     \_/\_/  \___/|_| \_\_____|____/
+</template>
+<script>
+$('body').terminal({}, {
+  greetings: greetings.innerHTML
+});
+```
+
+See this [CodePen demo](https://codepen.io/jcubic/pen/WNOeKmj) that also shows ASCII art with some formatting.
+
 ### Command line history
 
 Each time you press `<Enter>`, the command is saved in the history (you can disable this by using the history option). History is saved in **localStorage** or with **cookies**.
