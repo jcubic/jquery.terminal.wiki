@@ -266,11 +266,7 @@ term.echo('<a href="https://terminal.jcubic.pl">jQuery Terminal</a>')
 ### Extension XML Formatter
 
 In version 2.28.0 xml_formatter was updated to allow to use better XML like syntax. Available tags (except CSS colors) are:
-<!--
-TODO: <font size="<num>" spacing="<num>.px">text</font>
-<large size="<num>">text</large>
-<wide spacing="<num>.px">text</wide>
--->
+
 ```xml
 <img src="<URL>" alt="text"/>
 <bold>text</bold>
@@ -284,16 +280,24 @@ TODO: <font size="<num>" spacing="<num>.px">text</font>
 
 There are also aliases: `b` for bold, `i` for italic, `a` for a link.
 
+
+In version 2.29.0 those two tags got removed:
+```xml
+<large size="<num>">text</large>
+<wide spacing="<num>.px">text</wide>
+```
+and replaced with single:
+
+```xml
+<font size="<num>" spacing="<num>.px">text</font>
+```
+
 Using XML formatter is much better because it supports nesting like normal XML syntax. And you don't need to worry about XSS and escaping user-generated content.
 
 See [Basic XML formatter demo](https://codepen.io/jcubic/pen/poPZGqe?editors=0110).
 
-<!--
-
 in version 2.29.0 xml_formatter supports adding custom tags to the syntax.
-See [an example of adding figlet as new XML syntax](https://codepen.io/jcubic/pen/rNmXabx?editors=0010) that can be used with font tag that changes the size of ASCII Art.
-
--->
+See [an example of adding `<figlet>` as new XML syntax](https://codepen.io/jcubic/pen/rNmXabx?editors=0010) that can be used with font tag that changes the size of ASCII Art and color tags.
 
 ### Formatting targets
 
