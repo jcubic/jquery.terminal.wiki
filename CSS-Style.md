@@ -1,7 +1,7 @@
 ## Custom Properties
 
 ```css
-:root {
+.terminal {
     --color: green;
     --background: white;
     --link-color: darkblue;
@@ -11,7 +11,7 @@
 ## Size
 
 ```css
-:root {
+.terminal {
     --size: 1.5;
 }
 ```
