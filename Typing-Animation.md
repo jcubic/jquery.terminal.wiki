@@ -14,6 +14,17 @@ term.set_prompt("name: ", { typing: true, delay: 200 });
 term.echo("Hello", { typing: true, delay: 200 });
 ```
 
+### exec animation
+Since version 2.29.0 exec also supports animation, it works similar to `enter` using low-level API but here it will also invoke the command,
+after the animation finishes.
+
+```
+term.exec("Hello", { typing: true, delay: 200 });
+```
+
+All those functions return a Promise (jQuery Deferred) that resolves when animation ends.
+
+
 ## Low-level API
 
 Low-level API is single method `terminal::typing`:
