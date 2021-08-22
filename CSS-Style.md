@@ -27,6 +27,16 @@ See [[Responsive Font Size|Mobile-Web-Terminal-and-Responsive-Text#responsive-fo
     --original-color: white;
 }
 ```
+## Glow
+From version 2.29.0 there is css variable that can be easily used to enable glow effect:
+
+```css
+:root {
+  --glow: 1;
+}
+```
+
+See [Glow Demo](https://codepen.io/jcubic/pen/yGPdRV)
 
 ## Using custom properties with formatting
 You can use custom properties on a single piece of text that you render using echo.
