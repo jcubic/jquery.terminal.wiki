@@ -1,4 +1,4 @@
-### Table of Contents
+## Table of Contents
 1. [Introduction](#user-content-introduction)
 2. [Unpkg CDN](#user-content-unpkg-cdn)
 3. [Html page](#user-content-html-page)
@@ -16,14 +16,14 @@
 27. [Executing commands from JavaScript](#user-content-executing-commands-from-javascript)
 29. [Updating lines](#user-content-updating-lines)
 
-### Introduction
+## Introduction
 
 [jQuery Terminal is a **JavaScript library**](https://terminal.jcubic.pl/) that requires **jQuery** to work properly. To create an app using jQuery Terminal, first, you need to create an HTML page, and then include jQuery and both the JavaScript and CSS files from jQuery Terminal. You can also use **webpack** or other *bundlers* but we will not discuss this here.
 In this tutorial, you will learn all the basics needed to create your own Terminal on a webpage and also the explanations for all the features.
 
 You can also read this article: [How to create interactive terminal like website?](https://itnext.io/how-to-create-interactive-terminal-like-website-888bb0972288).
 
-### Unpkg CDN
+## Unpkg CDN
 
 The best way to get jQuery Terminal is from [unpkg.com](https://unpkg.com/#/) that serves files from [npm repository](https://npmjs.com). With it, you don't need to host the files yourself. It's useful if you want to create a quick proof of concept or if you want to use one of the demo services like Codepen, JSFiddle.
 
@@ -45,7 +45,7 @@ It's the same principle for the CSS file, you can use an URL like:
 https://unpkg.com/jquery.terminal@2.x.x/css/jquery.terminal.min.css
 ```
 
-### HTML page
+## HTML page
 
 A basic HTML page using unpkg.com CDN will look like this
 
@@ -64,7 +64,7 @@ A basic HTML page using unpkg.com CDN will look like this
 
 Of course, you can use local files instead by downloading them directly, by installing with npm or bower, or even by cloning the git repository.
 
-### Initialization
+## Initialization
 
 To initialize the plugin and create your terminal, you need to invoke the plugin. To do that, you need to select some element of the page, by using a CSS selector with jQuery.
 
@@ -104,7 +104,7 @@ $(function() {
 ```
 
 
-### Creating the interpreter
+## Creating the interpreter
 
 You know how to invoke the plugin; you need now to specify the interpreter (the first argument of the plugin) and define some options; you probably want at least to remove default greetings, which is discussed later in this document.
 
@@ -193,7 +193,7 @@ $(function() {
 });
 ```
 
-### Accessing Terminal Object
+## Accessing Terminal Object
 
 Terminal objects have useful methods that you can invoke; the whole list of methods is in the [API documentation](https://terminal.jcubic.pl/api_reference.php). To access this object, which is a standard jQuery object with additional methods, you can use:
 
@@ -223,7 +223,7 @@ $('#terminal').terminal(function(command, term) {
 
 This is useful, for example, when you use ES5 and `setTimeout` and want to call `echo` after a delay (with ES6 you can use the *arrow* function).
 
-### What can you echo?
+## What can you echo?
 
 The `echo` method of the terminal instance is the most common function that you will use with the terminal, is quite versatile; you can use `echo` to print stuff on the terminal, you can call it with the following:
 * String
@@ -244,7 +244,7 @@ You can also echo any HTML element like canvas or video. And with the new API in
 
 Check also [[Formatting and Syntax Highlighting]] for details about the internal syntax of echo colors, basic styles, images, and links.
 
-### Greetings
+## Greetings
 
 The second argument to the terminal plugin is an object where you can put your options. The "greetings" is one of them. It is the first text that is echoed into the terminal.
 
@@ -297,7 +297,7 @@ $('body').terminal({}, {
 
 See this [CodePen demo](https://codepen.io/jcubic/pen/WNOeKmj) that also shows ASCII art with some formatting.
 
-### Command line history
+## Command line history
 
 Each time you press `<Enter>`, the command is saved in the history (you can disable this by using the history option). History is saved in **localStorage** or with **cookies**.
 
@@ -313,7 +313,7 @@ If you want the history to persist only during the current session, you can use 
 
 But this will make all the data actually saved to memory (the same will happen with all data required by terminal like authentication token or interpreter names).
 
-### Prompt
+## Prompt
 
 The prompt is the string at the beginning of the command line, you can specify the prompt using:
 * prompt option
@@ -349,7 +349,7 @@ $('#terminal').terminal("service.py", {
 });
 ```
 
-### Reading text from user
+## Reading text from user
 
 If you're in interpreter function and want to ask user for input and then process it (like in C scanf) you can use function read:
 
@@ -400,7 +400,7 @@ But there are differences, by default read will disable history with push you ca
 history `this.cmd().history().disable();` cmd is another plugin that is used internally but you can also use it on your own, it have simplified API.
 Here is [demo if simple terminal created using cmd plugin](https://codepen.io/jcubic/pen/XaoqGp). The other difference is, that the read will invoke callback and resolve promise with empty last name if the user press enter (and doesn't type anything), here it will only work if last_name is not empty.
 
-### Masking password
+## Masking password
 
 If you want to read the password from the user you can use the method set mask. It can be any string and each character you type will be replaced with this
 character, you can also use an empty string to have a password like in some Unix commands like `mysql`.
@@ -413,7 +413,7 @@ $('#terminal').terminal(function() {
 
 this will set the mask to `-` character if you use true it will us asterisk.
 
-### Key Shortcuts
+## Key Shortcuts
 
 The best way to add key shortcuts is to use keymap option which accept object with shortcut as strings and function that will be invoked on this shortcut:
 
@@ -451,7 +451,7 @@ this will change the prompt with a counter for each enter key.
 
 The order of mnemonics looks like this CTRL+META+SHIFT+ALT and at the beginning is special modifier HOLD. The shortcut will be invoked when you hold the key.
 
-### Asynchronous Commands
+## Asynchronous Commands
 
 If you have Async commands, which mean commands that execute later in time you should pause the terminal and resume it after you've done processing. This will ensure
 that your command will be invoked properly (mostly because of one feature which is invoking commands from URL hash or using exec method, discussed later in this document).
@@ -501,7 +501,7 @@ $('#terminal').terminal({
 });
 ```
 
-### Executing commands from JavaScript
+## Executing commands from JavaScript
 
 There are few different types of executing commands, you can use method `term.exec` to invoke different command:
 
@@ -554,7 +554,7 @@ build in keymap options.
 
 You can also execute commands from the server see [[Invoking-Commands-and-terminal-methods-from-Server]].
 
-### Updating lines
+## Updating lines
 
 You can also update the lines that get echo to the terminal using the update method.
 
