@@ -290,6 +290,7 @@ Another solution is to use `<template>` tag in HTML:
 </template>
 <script>
 $('body').terminal({}, {
+  // NOTE: tags with ID are defined as global variable
   greetings: greetings.innerHTML
 });
 ```
