@@ -31,8 +31,10 @@ See [[Responsive Font Size|Mobile-Web-Terminal-and-Responsive-Text#responsive-fo
 From version 2.29.0 there is css variable that can be easily used to enable glow effect:
 
 ```css
-:root {
-  --glow: 1;
+.terminal {
+    --color: rgba(0, 200, 0, 0.99);
+    --animation: terminal-glow;
+    --glow: 1;
 }
 ```
 
