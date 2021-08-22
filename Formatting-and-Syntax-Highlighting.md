@@ -98,7 +98,7 @@ npm install -g jquery.terminal
 LC_ALL=C MAN_KEEP_FORMATTING=1 man -P cat man | from-ansi > man.txt
 ```
 
-This will save the output of the man command and save it into a file.
+This will save the output of the man command and save it into a file (-P will use cat as pager and the env variables will make sure that you will get formatting and English version of the man page).
 
 If you have ANSI art file (you can get those from [16colo.rs](https://16colo.rs/)). You can generate jQuery Terminal formatting file with this command:
 
