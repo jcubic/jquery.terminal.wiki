@@ -1,4 +1,4 @@
-### Less command
+## Less command
 
 If you want to have *less* like command, you can use an additional file:
 
@@ -79,12 +79,15 @@ After you include the file you have access to XML-like syntax to format the text
 Available tags:
 * all CSS colors have their tags, for example `<rebeccapurple>...</rebeccapurple>`.
 * `<img src=".." alt=".."/>` tag with `src` and optional `alt` attribute.
-* `<link>` with `<a>` alias
-* `<wide>` with optional `spacing` that (it need to be in units e.g. `px`).
-* `<large>` with `<big>` alias with optional `size` operty that is the same `--size` css variable.
+* `<link>` with `<a>` alias.
+* `<wide>` with optional `spacing` that (it need to be in units e.g. `px`) (removed in version 2.29.0 and replaced with `<font>`).
+* `<large>` with `<big>` alias with optional `size` operty that is the same `--size` css variable (removed in version 2.29.0 and replaced with `<font>`).
 * style tags `<bold>`, `<overline>`, `<strike>`, `<underline>`, `<glow>` and `<italic>` (italic and bold have alias `<i>` and `<b>`).
 
 To see how it works see this [CodePen demo](https://codepen.io/jcubic/pen/poPZGqe).
+
+From version 2.29.0 xml_formatter supports adding custom tags to the syntax.
+See [an example of adding `<figlet>` as new XML syntax](https://codepen.io/jcubic/pen/rNmXabx?editors=0010) that can be used with font tag that changes the size of ASCII Art and color tags.
 
 ## Pipe
 See [CodePen Demo](https://codepen.io/jcubic/pen/vYLvvXx)
