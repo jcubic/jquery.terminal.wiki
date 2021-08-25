@@ -18,7 +18,7 @@ term.echo("Hello", { typing: true, delay: 200 });
 Since version 2.29.0 exec also supports animation, it works similar to `enter` using low-level API but here it will also invoke the command,
 after the animation finishes.
 
-```
+```javascript
 term.exec("Hello", { typing: true, delay: 200 });
 ```
 
