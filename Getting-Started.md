@@ -293,6 +293,7 @@ $('body').terminal({}, {
   // NOTE: tags with ID are defined as global variable
   greetings: greetings.innerHTML
 });
+</script>
 ```
 
 See this [CodePen demo](https://codepen.io/jcubic/pen/WNOeKmj) that also shows ASCII art with some formatting.
