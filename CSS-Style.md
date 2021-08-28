@@ -44,3 +44,7 @@ See [Glow Demo](https://codepen.io/jcubic/pen/yGPdRV)
 You can use custom properties on a single piece of text that you render using echo.
 
 See [[Attribute Formatter|Formatting-and-Syntax-Highlighting#attribute-formatter]].
+
+## Creating Terminal that fits into 3D image
+You can use CSS transform to fit the terminal into any image. An example image of a computer or laptop.
+[Here is a demo that shows how to calculate the matrix needed for transformation](https://codepen.io/jcubic/pen/PojPbZz).
