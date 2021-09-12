@@ -28,7 +28,14 @@ This will create an interpreter with both JSON-RPC service in PHP file and custo
 With this setup, you can create a procedure `"hello"` in JSON-RPC service that will return `"[[ foo 1 2 3 ]]"` and when you type "hello" it will run `console.log({a, b, c});`.
 
 You can also return `"[[ exit ]]"` from JSON-RPC and when that procedure will be executed (you type the proper command) it will log out from the interpreter if you have a login or call pop if you're in the nested interpreter. There is also one feature that's disabled by default for security reasons (see 
-[security section in API reference](https://terminal.jcubic.pl/api_reference.php#security)). To execute terminal method, like for instance shortcut CTRL+R from the server, you
+[security section in API reference](https://terminal.jcubic.pl/api_reference.php#security)).
+
+## Simple Example
+Here is [a simple demo that shows how controlling the terminal from server works](https://codepen.io/jcubic/pen/WNpXyNo?editors=0010). The demo exposes methods that can be used to save and restore the terminal state.
+
+## Invoking Terminal Methods
+
+To execute terminal method, like for instance shortcut CTRL+R from the server, you
 can use this syntax:
 
 ```
@@ -82,4 +89,4 @@ $('body').terminal([
 ], { checkArity: false });
 ```
 
-with this code, the server (JSON-RPC) can return the string `"[[ typing 'hello' 200 ]]"` to create typing animation of "hello" and you can also you can sue the last argument to command to execute the next command. For instance, you can add the command `"ask"` that you will need to write next to typing that will ask the user for his name and save it in localStorage for the retrival. To do that just return `"[[ typing 'hello' 200 "ask" ]]"` from the server.
+with this code, the server (JSON-RPC) can return the string `"[[ typing 'hello' 200 ]]"` to create typing animation of "hello" and you can also you can sue the last argument to command to execute the next command. For instance, you can add the command `"ask"` that you will need to write next to typing that will ask the user for his name and save it in localStorage for the retrieval. To do that just return `"[[ typing 'hello' 200 "ask" ]]"` from the server.
