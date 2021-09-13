@@ -27,6 +27,9 @@ See [[Responsive Font Size|Mobile-Web-Terminal-and-Responsive-Text#responsive-fo
     --original-color: white;
 }
 ```
+
+Check this [Codepen demo](https://codepen.io/jcubic/pen/oNXqJWY) to see the styling of a different parts of the terminal.
+
 ## Glow
 From version 2.29.0 there is css variable that can be easily used to enable glow effect:
 
