@@ -230,8 +230,9 @@ The `echo` method of the terminal instance is the most common function that you 
 * Array of strings (it will print the array as columns)
 * Any other value that can have toString method (so also numbers or boolean that are boxed in Number object or any custom object that have toString method).
 * Promise that resolves to any of the above
+* function that returns any of the above, with functions you can write code that is responsive (that changes when the terminal is resized), see [[Mobile Web Terminal and Responsive Text]].
 
-A limitation is that you can't call `echo` with an array of other values, only an array of strings. And JavaScript objects are printed as `[object Object]` (because this what's returned by the toString method), but this may change and new printing objects may be introduced in the future.
+A limitation is that you can't call `echo` with an array of other values, only an array of strings. And JavaScript objects are printed as `[object Object]` (because this is what's returned by the toString method), but this may change and new printing objects may be introduced in the future.
 
 From version 2.9.0 new feature was added to allow echo DOM nodes and jQuery Objects. So you can use:
 
