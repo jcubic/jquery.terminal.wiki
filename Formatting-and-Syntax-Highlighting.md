@@ -88,6 +88,8 @@ A\x08AB\x08BC\x08C
 
 which will display **ABC** in bold text. `\x08` is the code for the backspace key; so you simply write two times the same character to make it **bold**; if you use `A\x08_` you will get underline instead. Backspace (`\x08` characters) should work the same as in the Linux terminal.
 
+See also [rendering of ANSI art demo](https://codepen.io/jcubic/pen/pxdxmN?editors=0010).
+
 From version 2.27.0 (2.27.1) the library added an executable utility that allows converting ANSI formatting and ANSI Art files:
 
 ```bash
