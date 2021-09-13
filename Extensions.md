@@ -86,6 +86,9 @@ See [CodePen Demo](https://codepen.io/jcubic/pen/MJyYEx)
 On systems that don't support emoji on the system level (like Windows 10).
 See [CodePen Demo](https://codepen.io/jcubic/pen/qPVMPg)
 
+## Font-Awesome
+They work out of the box, see this [Codepen demo](https://codepen.io/jcubic/pen/oNjBbxM?editors=0010) of how to use them using formatter.
+
 ## Unix Formatting
 See [[Formatting-and-Syntax-Highlighting#ansi-escape-codes]]
 
