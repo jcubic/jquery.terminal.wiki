@@ -138,3 +138,5 @@ Even that animation is rendered on a canvas, CSS custom properties (CSS variable
 
 ## Limitations
 Animation doesn't wrap if lines are longer than the width of the terminal. You should use the `cols()` function to determine the size of the terminal and handle wrapping yourself if possible or just cut the animation (using substring).
+
+Animation API renders the content of a canvas, if you have a small output you can animate using [terminal::update(-1, ...)](https://terminal.jcubic.pl/api_reference.php#update) or just using clear and echo as in [Parot Demo](https://codepen.io/jcubic/pen/rdGbqW?editors=0010).
