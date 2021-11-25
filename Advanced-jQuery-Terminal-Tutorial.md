@@ -188,6 +188,7 @@ The main function for displaying the content of the terminal is the `echo` metho
 
 **TODO:**
 * Using ASCII libraries [awesome-ascii](https://github.com/jcubic/awesome-ascii)
+* ASCII examples: [ASCII Image Upload](https://codepen.io/jcubic/pen/zwjLbV)
 * Using Web Worker for ANSI ART rendering (see example [bookmarklet](https://github.com/jcubic/terminal-bookmarks/blob/master/16colors.js))
 * [Drawing ANSI Art](https://codepen.io/jcubic/pen/pxdxmN?editors=0010)
 * Preprocess ANSI with executable
