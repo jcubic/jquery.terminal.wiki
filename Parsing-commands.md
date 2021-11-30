@@ -104,7 +104,7 @@ fetch --url https://example.com/file.txt - will fetch the file using GET method
 
 And here is another example of sudo command:
 
-```javscript
+```javascript
 $('body').terminal({
   sudo(command, ...args) {
      const options = $.terminal.parse_options(args, { boolean: ['f', 'r']});
