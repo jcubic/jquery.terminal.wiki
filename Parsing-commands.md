@@ -107,7 +107,7 @@ And here is another example of sudo command:
 ```javascript
 $('body').terminal({
   sudo(command, ...args) {
-     const options = $.terminal.parse_options(args, { boolean: ['f', 'r']});
+     const options = $.terminal.parse_options(args, { boolean: ['f', 'r'] });
      if (command === 'rm' && options.r && options.f) {
         if (options._.length) {
            const [dir] = options._;
