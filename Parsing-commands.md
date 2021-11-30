@@ -102,4 +102,35 @@ fetch --url https://example.com/file.txt --method POST - will fetch the file usi
 fetch --url https://example.com/file.txt - will fetch the file using GET method
 ```
 
+And here is another example of sudo command:
+
+```javscript
+$('body').terminal({
+  sudo(command, ...args) {
+     const options = $.terminal.parse_options(args, { boolean: ['f', 'r']});
+     if (command === 'rm' && options.r && options.f) {
+        if (options._.length) {
+           const [dir] = options._;
+           this.echo(`wipe ${dir}`);
+        } else {
+           this.error('rm: missing operand');
+        }
+     }
+  }
+}, {
+  checkArity: false
+});
+```
+
+It allow to execute:
+
+```
+> sudo rm -rf
+rm: missing operand
+> sudo rm -rf /
+wipe /
+```
+
 Another usage example of this function can be found in the [API reference](https://terminal.jcubic.pl/api_reference.php#parse_options).
+
+
