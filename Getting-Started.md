@@ -457,7 +457,6 @@ The order of mnemonics looks like this CTRL+META+SHIFT+ALT and at the beginning 
 
 If you have Async commands, which mean commands that execute later in time you should pause the terminal and resume it after you've done processing. This will ensure
 that your command will be invoked properly (mostly because of one feature which is invoking commands from URL hash or using exec method, discussed later in this document).
-If you don't care about the order of commands you don't need to pause the terminal.
 
 To pause the terminal and don't accept input from a user, you can use `pause()` method and to resume the state you can use `resume()` method. You can also return a promise
 from the interpreter, but the resolved value will be printed on the terminal, to avoid this you can resolve to undefined (or add empty then if you don't use Promise constructor).
