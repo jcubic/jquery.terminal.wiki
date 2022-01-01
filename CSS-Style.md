@@ -41,6 +41,8 @@ From version 2.29.0 there is css variable that can be easily used to enable glow
 }
 ```
 
+From version 2.31.0 you don't need to change animation to have glow on the cursor.
+
 See [Glow Demo](https://codepen.io/jcubic/pen/yGPdRV)
 
 ## Using custom properties with formatting
