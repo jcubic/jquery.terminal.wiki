@@ -14,6 +14,14 @@ term.set_prompt("name: ", { typing: true, delay: 200 });
 term.echo("Hello", { typing: true, delay: 200 });
 ```
 
+### enter animation
+
+```javascript
+term.enter("Hello", { typing: true, delay: 200 });
+```
+
+Enter method is missing feature added in version 2.31.0. It's like exec but without executing the command, it just echo the prompt and given command.
+
 ### exec animation
 Since version 2.29.0 exec also supports animation, it works similar to `enter` using low-level API but here it will also invoke the command,
 after the animation finishes.
@@ -38,7 +46,7 @@ term.typing(<type>, <delay>, <string>, options);
 * type is one of the strings: `'prompt'`, `'echo'` or `'enter'`.
 * **prompt** animation as the name suggests is an animation of the prompt and at the end, the prompt is set to the given string.
 * **echo** animation as the name suggests animate the string that is echo into the terminal.
-* **enter** animation is an animation of entering the command and pressing enter, it uses the current prompt as a prefix after the animation starts. Enter animation doesn't have a higher-level counterpart.
+* **enter** animation is an animation of entering the command and pressing enter, it uses the current prompt as a prefix after the animation starts.
 
 ## Disabling interactive mode
 > This will be improved and it's tracked by issue [#683](https://github.com/jcubic/jquery.terminal/issues/683)
