@@ -47,7 +47,7 @@ class TextAnimation {
 
 The core is using this API:
 
-```
+```javascript
 term.echo('<Some String>');
 var index = term.last_index();
 setInterval(() => {
