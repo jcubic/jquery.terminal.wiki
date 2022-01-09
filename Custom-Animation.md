@@ -1,4 +1,4 @@
-You can create custom Text-based animation like this;
+You can create custom Text-based animation like this:
 
 ```javascript
 var animation = false;
