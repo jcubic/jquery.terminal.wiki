@@ -45,4 +45,17 @@ class TextAnimation {
 }
 ```
 
+The core is using this API:
+
+```
+term.echo('<Some String>');
+var index = term.last_index();
+setInterval(() => {
+   term.update(index, 'ANIMATION STEP');
+}, delay);
+```
+
+But with the better abstraction of a single Class that does the animation.
+
+
 See [CodePen Demo](https://codepen.io/jcubic/pen/poWOWYw?editors=0010)
