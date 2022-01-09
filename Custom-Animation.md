@@ -1,6 +1,16 @@
 You can create custom Text-based animation like this:
 
 ```javascript
+term.echo('<Some String>');
+var index = term.last_index();
+setInterval(() => {
+   term.update(index, 'ANIMATION STEP');
+}, delay);
+```
+
+You can create abstraction over animation with a class and `renderHandler`:
+
+```javascript
 var animation = false;
 
 var term = $('body').terminal(function(command) {
@@ -44,18 +54,5 @@ class TextAnimation {
     }
 }
 ```
-
-The core is using this API:
-
-```javascript
-term.echo('<Some String>');
-var index = term.last_index();
-setInterval(() => {
-   term.update(index, 'ANIMATION STEP');
-}, delay);
-```
-
-But with the better abstraction of a single Class that does the animation.
-
 
 See [CodePen Demo](https://codepen.io/jcubic/pen/poWOWYw?editors=0010)
