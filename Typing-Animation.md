@@ -32,6 +32,7 @@ term.exec("Hello", { typing: true, delay: 200 });
 
 All those functions return a Promise (jQuery Deferred) that resolves when the animation ends.
 
+If you return that promise from the interpreter it will automatically pause the terminal while the animation is running.
 
 ## Low-level API
 
