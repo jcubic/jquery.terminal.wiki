@@ -184,6 +184,7 @@ The main function for displaying the content of the terminal is the `echo` metho
 * [[Invoking Commands and terminal methods from Server]].
 * [[Typing Animation]]
 * [[Animation]] new in 2.28.0
+* [[Custom Animation]]
 * [[Forms]] new in 2.28.0
 
 **TODO:**
