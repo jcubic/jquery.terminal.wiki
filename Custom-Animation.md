@@ -45,4 +45,4 @@ class TextAnimation {
 }
 ```
 
-Demo: https://codepen.io/jcubic/pen/poWOWYw?editors=0010
+See [CodePen Demo](https://codepen.io/jcubic/pen/poWOWYw?editors=0010)
