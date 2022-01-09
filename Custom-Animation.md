@@ -3,12 +3,16 @@ You can create custom Text-based animation like this:
 ```javascript
 term.echo('<Some String>');
 var index = term.last_index();
-setInterval(() => {
-   term.update(index, 'ANIMATION STEP');
+var timer = setInterval(() => {
+    if (shoultStop) {
+        clearInterval(timer);
+    } else {
+        term.update(index, '<ANIMATION STEP>');
+    }
 }, delay);
 ```
 
-You can create abstraction over animation with a class and `renderHandler`:
+You can create an abstraction over animation with a class and `renderHandler`:
 
 ```javascript
 var animation = false;
