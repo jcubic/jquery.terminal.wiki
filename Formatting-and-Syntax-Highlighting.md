@@ -63,6 +63,17 @@ $.terminal.syntax('website');
 
 Syntax highlighters are also useful if you want to have a command like *cat* or *less* where you show the content of the files.
 
+If you want to limit where should syntax highlighting be applied you can use:
+
+```javascript
+$.terminal.prism_formatters = {
+    prompt: true,
+    echo: true,
+    animation: true, // will be supported in version >= 2.32.0
+    command: true
+};
+```
+
 ### ANSI Escape codes
 
 ANSI escape codes are a way to format text most commonly seen in Unix terminals. The formatting looks like this:
