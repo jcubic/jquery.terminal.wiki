@@ -97,6 +97,8 @@ If you don't want to use auto-discovery you can use the option:
 }
 ```
 
+**NOTE**: There is an issue [#619](https://github.com/jcubic/jquery.terminal/issues/619) to support [Open-RPC](https://open-rpc.org/).
+
 ### Object
 
 The object can have functions that will be executed when a command with a specific name is
