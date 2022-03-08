@@ -351,6 +351,21 @@ $('#terminal').terminal("service.py", {
 });
 ```
 
+And of course you can also use async await for prompt (because it's just syntax sugar for promises).
+
+Prompt can also be multiline example:
+
+```javascript
+$('#terminal').terminal("service.py", {
+    prompt() {
+        return `┌──(guest@term)
+└─\$ `;
+    }
+});
+```
+
+See this [demo](https://codepen.io/jcubic/pen/jOaoGKJ?editors=0010).
+
 ## Reading text from user
 
 If you're in interpreter function and want to ask user for input and then process it (like in C scanf) you can use function read:
