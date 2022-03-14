@@ -12,7 +12,11 @@ This will create a red bold text on a white background.
 
 More about the [syntax of Terminal formatting in API reference](https://terminal.jcubic.pl/api_reference.php#echo).
 
-If you need to echo brackets, the best way is to use the `$.terminal.escape_brackets` function.
+If you need to echo brackets or backslash (`[ ] \`), the best way is to use the `$.terminal.escape_brackets` function or an alias `$.terminal.escape_formatting`.
+
+```javascript
+term.echo('[[;red;]' + $.terminal.escape_formatting(message) + ']');
+```
 
 ### Links
 
