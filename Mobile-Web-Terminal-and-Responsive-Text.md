@@ -11,7 +11,7 @@ jQuery Terminal works out of the box on mobile. Be sure to not use examples that
 
 ### Responsive font size:
 
-You can use this responsive CSS to make the size of the terminal change to make to fit into the screen:
+You can use this responsive CSS to make the size of the font change to make to better fit into the screen size:
 ```css
 @media screen and (min-width: 1200px) {
     :root {
