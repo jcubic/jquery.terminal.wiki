@@ -36,7 +36,11 @@ term.echo(function() {
 
 You can return a string, an array of strings, or a Promise of them.
 
-You can see how this works in [Pipe demo](https://codepen.io/jcubic/pen/vYLvvXx?editors=0110) or [Responsive Figlet Demo](https://codepen.io/jcubic/pen/jOWvENE).
+You can see how this works in:
+
+* [Pipe demo](https://codepen.io/jcubic/pen/vYLvvXx?editors=0110)
+* [Responsive Figlet Demo](https://codepen.io/jcubic/pen/jOWvENE).
+* [Demo of ASCII Canvas](https://codepen.io/jcubic/pen/QWqJYJL)
 
 ### Wrapping and formatted that changes the size
 When you use formatted that changes size, example using [[XML Formatting|Formatting-and-Syntax-Highlighting#extension-xml-formatter]] `<font>` tag. You need to divide the cols() by the size factor.
