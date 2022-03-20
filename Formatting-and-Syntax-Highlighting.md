@@ -47,19 +47,33 @@ https://cdn.jsdelivr.net/npm/prismjs/themes/prism.css
 
 by default *PrismJS* only includes the HTML, CSS, and JavaScript syntax. If you need others like *python* or *SQL*, you need to include one of the [component files](https://unpkg.com/prismjs/components/); they are also on *npm* and on [GitHub](https://github.com/PrismJS/prism).
 
+**NOTE**: default prism doesn't work 100% as it should that's why there is a copy of the CSS files in [terminal-prism repo](https://github.com/jcubic/terminal-prism), that adds CSS variables to Prism (the code is a simple script that adds CSS Variables to existing PrismJS).
+
+So you can use this, as a replacement for PrismJS CSS:
+
+```
+https://cdn.jsdelivr.net/npm/terminal-prism/css/prism.css
+```
+
+You can also use different theme, just open directory and try them out:
+
+```
+https://cdn.jsdelivr.net/npm/terminal-prism/css/
+```
+
 After you have included the *PrismJS* files, you also need to include the jQuery Terminal Prism wrapper:
 
 ```
 https://cdn.jsdelivr.net/npm/jquery.terminal/js/prism.js
 ```
 
-Finally, you can call the `syntax` function somewhere after the terminal and prismJS files have been "imported". It doesn't need to be in `$(function() {});`. To get python highlighting, as an example:
+Finally, you can call the `syntax` function somewhere after the terminal and PrismJS files have been "imported". It doesn't need to be in `$(function() {});`. To get python highlighting, as an example:
 
 ```javascript
 $.terminal.syntax('python')
 ```
 
-There is one additional *syntax highlighting* added by the *Terminal prism wrapper* which is for the website to highlight HTML, CSS, and javascript. This is mainly for CSS and js that is defined in the *style* parameter for CSS and inside `<script>...</script> for javascript.
+There is one additional *syntax highlighting* added by the *Terminal prism wrapper* (called `website`) which is to highlight HTML, CSS, and javascript. This is HTML that include mix of CSS and JS that are defined by the `<style>...</style>` and `<script>...</script> tags.
 
 ```javascript
 $.terminal.syntax('website');
