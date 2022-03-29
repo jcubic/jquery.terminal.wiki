@@ -171,7 +171,7 @@ If you want that your nested formatters inherit style example:
 $.terminal.nested_formatting.__inherit__ = true;
 ```
 
-See [Inherit Demo](https://codepen.io/jcubic/pen/MWybXZX?editors=0010).
+See [Inherit Demo](https://codepen.io/jcubic/pen/MWybXZX?editors=0010). The `__inherit__` was made the default in version 2.28.0.
 
 If you use the `new_formatter` function, your formatter also can have nesting.
 
