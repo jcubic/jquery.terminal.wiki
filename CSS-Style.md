@@ -53,3 +53,13 @@ See [[Attribute Formatter|Formatting-and-Syntax-Highlighting#attribute-formatter
 ## Creating Terminal that fits into 3D image
 You can use CSS transform to fit the terminal into any image. An example image of a computer or laptop.
 [Here is a demo that shows how to calculate the matrix needed for transformation](https://codepen.io/jcubic/pen/PojPbZz).
+
+
+## Using Terminal style outside of Terminal
+If you want to use links with the same style as the terminal or set background/color in one place. For instance if you want footer in same style as the terminal you can use this code:
+
+```html
+<div class="terminal external">
+   this is random text with <a href="https://example.com">link</a>
+<div>
+```
