@@ -56,7 +56,7 @@ You can use CSS transform to fit the terminal into any image. An example image o
 
 
 ## Using Terminal style outside of Terminal
-If you want to use links with the same style as the terminal or set background/color in one place. For instance if you want footer in same style as the terminal you can use this code:
+If you want to use links with the same style as the terminal or set background/color in one place. For instance if you want footer in same style as the terminal you can use this code (added in 2.32.0):
 
 ```html
 <div class="terminal external">
