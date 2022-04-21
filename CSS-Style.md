@@ -20,7 +20,7 @@ You can change the size depending on the size of the terminal (browser window) u
 
 See [[Responsive Font Size|Mobile-Web-Terminal-and-Responsive-Text#responsive-font-size]]
 
-## Style just cursor
+## Style just the cursor
 
 ```css
 .cmd-cursor {
