@@ -63,3 +63,17 @@ If you want to use links with the same style as the terminal or set background/c
    this is random text with <a href="https://example.com">link</a>
 <div>
 ```
+
+## Reduced motion
+
+You can respect user settings and disable cursor animation with this bit of CSS:
+
+```css
+@media (prefers-reduced-motion) {
+    :root {
+        --animation: terminal-none;
+    }
+}
+```
+
+animation-none was added in version 2.33.0.
