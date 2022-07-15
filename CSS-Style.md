@@ -77,6 +77,7 @@ You can respect user settings and disable cursor animation with this bit of CSS:
 ```
 
 animation-none was added in version 2.33.0.
+The above CSS is the default since version 2.34.0.
 
 ## See also
 * [[responsive font size|Mobile-Web-Terminal-and-Responsive-Text#responsive-font-size]]
