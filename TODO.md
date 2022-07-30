@@ -3,3 +3,4 @@
 * [scriptreply](https://codepen.io/jcubic/pen/PojZqMj?editors=0010)
 * [Speech API](https://codepen.io/jcubic/pen/gvaopG)
 * [JSON render](https://codepen.io/jcubic/pen/yLBjJRp)
+* [async command with loaders](https://codepen.io/jcubic/pen/rNGxGgJ)
