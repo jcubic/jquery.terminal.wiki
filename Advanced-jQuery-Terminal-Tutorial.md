@@ -9,6 +9,8 @@
 9. [[Extensions]]
 10. [[CSS Style]]
 
+**NOTE**: There is a task to create a proper tutorial that will show you step-by-step how to create a Terminal Based Resume. It's tracked in #801 the plan is to pack all advanced features + more ideas into one big article.
+
 ## Interpreter
 
 The interpreter is the first argument of jQuery plugin invocation:
