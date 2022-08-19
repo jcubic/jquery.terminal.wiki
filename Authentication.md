@@ -1,7 +1,9 @@
-If you want to restrict the users that can use the terminal, you can use authentication. The way jQuery Terminal implements authentication is using a token. The token is a way to validate if the client and server are the same person. The token is any true value, but ideally it should be a unique identifier that can be validated on the server. Example result of any hash function like md5 (I think you don't need to worry about collisions in the token, but you can use a more secured hash if you want) on current time saved in a safe place, like the database or a session.
+If you want to restrict the users that can use the terminal, you can use authentication. The way jQuery Terminal implements authentication is using a token. The token is a way to validate if the client and server are the same people. The token is any true value, but ideally, it should be a unique identifier that can be validated on the server. Example result of any hash function like md5 (I think you don't need to worry about collisions in the token, but you can use a more secured hash if you want) on current time saved in a safe place, like the database or a session.
 
-The simplest way of authentication is `login` option. If you have JSON-RPC interpreter you can set this option to `true` or stings and it will call login RPC method or method specified by the option and if RPC return truthy value, the best is token hash as string, it
-will log you in the the terminal. And from now own each call to RPC method will have token as first argument so each method on the server should check if token is valid.
+The simplest way of authentication is `login` option. If you have a JSON-RPC interpreter you can set this option to `true` or stings and it will call the login RPC method or method specified by the option and if RPC returns a truthy value, the best is token hash as string, it
+will log you in the terminal. And from now on each call to the RPC method will have a token as the first argument so each method on the server should check if the token is valid.
+
+And since the token is just a string, you can use [JWT](https://en.wikipedia.org/wiki/JSON_Web_Token) as a token.
 
 Examples
 ```javascript
@@ -36,9 +38,9 @@ $(function() {
     });
 });
 ```
-and `auth.py` should read JSON as POST data validate that this is valid user and if so generate a token (any value) and save it in safe place (that can't be accessed from the web).
+and `auth.py` should read JSON as POST data to validate that this is a valid user and if so generate a token (any value) and save it in a safe place (that can't be accessed from the web).
 
-Here we use fetch API to send POST request to the server in `auth.py` URI and whatever JSON it returns it will be used as a token, the server needs to return JSON string (texts `"<generated token>"`) or null (false will also work). `auth.py` should read JSON as POST data validate that this is a valid user and if so generate a token (any value) and save it in safe place (that can't be accessed from the web).
+Here we use fetch API to send POST request to the server in `auth.py` URI and whatever JSON it returns it will be used as a token, the server needs to return JSON string (texts `"<generated token>"`) or null (false will also work). `auth.py` should read JSON as POST data to validate that this is a valid user and if so generate a token (any value) and save it in a safe place (that can't be accessed from the web).
 
 If you want to have a prompt like in one of the previous sections (different prompt for login in users and guests) then you can't use login option because this will not
 allow using the terminal without login. Instead, you need to create a command that will call login method.
@@ -111,4 +113,4 @@ Here is alterative version using nested interpreter (`push` method) that you can
 
 login method works the same as the login option. The callback is an old API that was not removed to not introduce breaking changes.
 
-> In every API that have callback you can return a promise.
+> In every API that has a callback you can return a promise.
