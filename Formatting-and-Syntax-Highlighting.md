@@ -257,6 +257,16 @@ But using your own formatting is much cleaner and your code looks much better. E
 By default safe attributes are only `['title', /^aria-/, 'id', /^data-/]`, you can use explicit string as value.
 Or using regular expressions.
 
+### Markdown links
+
+Here is example of creating markdow links it's doesn't work exactly as in real markdown parser and may break when using parentheses or brackets but it works most of the time
+
+```javascript
+$.terminal.new_formatter([/\[([^]+)\]\((.*?)\)/g, function(_, label, url) {
+    return `[[!;;;;${url}]${label}]`;
+}]);
+```
+
 ### Image XML formatter
 
 Another example can be links and images:
@@ -291,6 +301,7 @@ term.echo('<a href="https://terminal.jcubic.pl">jQuery Terminal</a>')
 ```
 
 **NOTE:** if you want to have formatted that will allow you to combine formatters (example `big`, `img` and `a`) the best way is to create a single formatter that will parse this XML like format. Look at XML formatter as example [xml_formatting.js](https://github.com/jcubic/jquery.terminal/blob/master/js/xml_formatting.js), that allow to use XML syntax for colors.
+
 
 ### Extension XML Formatter
 XML formatting is defined in [xml_formatting.js](https://cdn.jsdelivr.net/npm/jquery.terminal/js/xml_formatting.js) file. You can import it using CDN or any other method described in [[Getting Started]] Guide.
