@@ -267,6 +267,8 @@ $.terminal.new_formatter([/\[([^]+)\]\((.*?)\)/g, function(_, label, url) {
 }]);
 ```
 
+Check this issue [Create markdown demo parser](https://github.com/jcubic/jquery.terminal/issues/827). If you like the idea, add a comment or reaction.
+
 ### Image XML formatter
 
 Another example can be links and images:
