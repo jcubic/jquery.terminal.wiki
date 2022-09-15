@@ -267,6 +267,12 @@ $.terminal.new_formatter([/\[([^]+)\]\((.*?)\)/g, function(_, label, url) {
 }]);
 ```
 
+After adding this you will be able to use links like on GitHub:
+
+```markdown
+[jQuery Terminal](https://terminal.jcubic.pl/)
+```
+
 Check this issue [Create markdown demo parser](https://github.com/jcubic/jquery.terminal/issues/827). If you like the idea, add a comment or reaction.
 
 ### Image XML formatter
