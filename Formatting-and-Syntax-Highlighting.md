@@ -259,7 +259,7 @@ Or using regular expressions.
 
 ### Markdown links
 
-Here is example of creating markdow links it's doesn't work exactly as in real markdown parser and may break when using parentheses or brackets but it works most of the time
+Here is an example of creating markdown links. It doesn't work exactly as in a real markdown parser and may break when using parentheses or brackets but it works most of the time
 
 ```javascript
 $.terminal.new_formatter([/\[([^]+)\]\((.*?)\)/g, function(_, label, url) {
