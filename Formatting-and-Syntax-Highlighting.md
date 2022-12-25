@@ -348,6 +348,75 @@ See [Basic XML formatter demo](https://codepen.io/jcubic/pen/poPZGqe?editors=011
 in version 2.29.0 xml_formatter supports adding custom tags to the syntax.
 See [an example of adding `<figlet>` as new XML syntax](https://codepen.io/jcubic/pen/rNmXabx?editors=0010) that can be used with font tag that changes the size of ASCII Art and color tags.
 
+### Markdown parser
+
+Here is [Peggy grammar](https://peggyjs.org/) for creating a simple Markdown parser for jQuery Terminal:
+
+```
+start = arr:(header / content / [\n])+ {
+	return arr.join('');
+}
+
+header = '#'+ ' '* text:inline_text* [\n] {
+	return '[[b;;]' + text.join('') + ']';
+}
+
+list_item = _ '*' text:inline_text* [\n] {
+  return '*' + text.join('') + '\n';
+}
+
+inline_text = bold / italic / link / [^\n]
+
+content = text:(image / inline_text / list_item)+ nl:[\n]? { return text.join('') + (nl || ''); }
+
+image = '!' + link:inline_link {
+	return '[[@;;;;' + link.url + ']' + link.text + ']';
+}
+
+link = link:inline_link {
+	return '[[!;;;;' + link.url + ']' + link.text + ']';
+}
+
+inline_link = '[' text:[^\]]* ']' '(' url:[^)]+ ')' {
+	return {
+    	text: text.join(''),
+        url: url.join('')
+    };
+}
+
+bold = bold_a / bold_b
+
+bold_a = '__' text:(text_bold_a / italic) '__' {
+	return '[[b;;]' + text + ']';
+}
+text_bold_a = text:[^_]+ {
+	return text.join('');
+}
+
+bold_b = '**' text:(text_bold_b / italic) '**' {
+	return '[[b;;]' + text + ']';
+}
+
+text_bold_b = text:[^\*]+ {
+	return text.join('');
+}
+
+italic = italic_a / italic_b
+
+italic_a = '*' text:[^\*]+ '*' {
+	return '[[i;;]' + text.join('') + ']';
+}
+
+italic_b = '_' text:[^_]+ '_' {
+	return '[[i;;]' + text.join('') + ']';
+}
+
+_ "whitespace" = [\s\t]*
+
+```
+
+The simple way to test this grammar is to copy and paste this grammar into [Peggy Plaground](https://peggyjs.org/online.html) or you can also check this [CodePen demo](https://codepen.io/jcubic/pen/zYLvPQa). The HTML panel contains generated parser.
+
 ### Formatting targets
 
 In version 2.18.0 jQuery Terminal allows picking where formatters should be applied:
