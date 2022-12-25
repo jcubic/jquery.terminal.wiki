@@ -352,7 +352,7 @@ See [an example of adding `<figlet>` as new XML syntax](https://codepen.io/jcubi
 
 Here is [Peggy grammar](https://peggyjs.org/) for creating a simple Markdown parser for jQuery Terminal:
 
-```
+```pegjs
 start = arr:(header / content / [\n])+ {
 	return arr.join('');
 }
