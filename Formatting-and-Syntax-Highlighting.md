@@ -415,7 +415,7 @@ _ "whitespace" = [\s\t]*
 
 ```
 
-The simple way to test this grammar is to copy and paste this grammar into [Peggy Plaground](https://peggyjs.org/online.html) or you can also check this [CodePen demo](https://codepen.io/jcubic/pen/zYLvPQa). The HTML panel contains generated parser.
+The simple way to test this grammar is to copy and paste this grammar into [Peggy Plaground](https://peggyjs.org/online.html) or you can also check this [CodePen demo](https://codepen.io/jcubic/pen/zYLvPQa).
 
 ### Formatting targets
 
