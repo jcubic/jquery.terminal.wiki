@@ -1,5 +1,7 @@
 If you want to restrict the users that can use the terminal, you can use authentication. The way jQuery Terminal implements authentication is using a token. The token is a way to validate if the client and server are the same people. The token is any true value, but ideally, it should be a unique identifier that can be validated on the server. Example result of any hash function like md5 (I think you don't need to worry about collisions in the token, but you can use a more secured hash if you want) on current time saved in a safe place, like the database or a session.
 
+## Automatic login
+
 The simplest way of authentication is `login` option. If you have a JSON-RPC interpreter you can set this option to `true` or stings and it will call the login RPC method or method specified by the option and if RPC returns a truthy value, the best is token hash as string, it
 will log you in the terminal. And from now on each call to the RPC method will have a token as the first argument so each method on the server should check if the token is valid.
 
@@ -20,6 +22,8 @@ $('body').terminal('service.php', {
 
 
 and JSON-RPC service requires each procedure to have a token as the first argument and validate it. It should throw an error if the token is invalid. When this happens the command will show an error on the terminal. You can use any implementation of JSON-RPC in your server-side language of choice.
+
+## Manual login
 
 You can also specify a function as login, where you can use naive check for the password in JavaScript or call the server to verify the user (you don't need to use JSON-RPC but it requires more code), which is a proper way to do.
 
@@ -115,3 +119,13 @@ Here is alterative version using nested interpreter (`push` method) that you can
 login method works the same as the login option. The callback is an old API that was not removed to not introduce breaking changes.
 
 > In every API that has a callback you can return a promise.
+
+## Autologin
+
+There is also an option to autologin if you get the token from somewhere else. Like from the other tab when using [cross tab communication sysend library](https://github.com/jcubic/sysend.js).
+
+```javascript
+sysend.on('login', ({ user, token }) => {
+   term.autologin(user, token);
+});
+```
