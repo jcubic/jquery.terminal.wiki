@@ -314,7 +314,7 @@ term.echo('<a href="https://terminal.jcubic.pl">jQuery Terminal</a>')
 ### Extension XML Formatter
 XML formatting is defined in [xml_formatting.js](https://cdn.jsdelivr.net/npm/jquery.terminal/js/xml_formatting.js) file. You can import it using CDN or any other method described in [[Getting Started]] Guide.
 
-The mean feature adds each CSS color as its own XML tag. So you can use e.g.: `<red>this is an error</red>` to make red text.
+The main feature adds each CSS color as its own XML tag. So you can use e.g.: `<red>this is an error</red>` to make the text red.
 
 In version 2.28.0 xml_formatter was updated to allow to use of better XML-like syntax. Available tags (except CSS colors) are:
 
