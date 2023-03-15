@@ -34,9 +34,22 @@ All those functions return a Promise (jQuery Deferred) that resolves when the an
 
 If you return that promise from the interpreter it will automatically pause the terminal while the animation is running.
 
+## Sequence of animations
+
+If you need to execute a sequence of animations, you need to wait until the previous animation finishes before you can call the next animation.
+The return value of a function that runs animation is always a promise. So you can use async/await to create a sequence of animations:
+
+```javascript
+async function animation() {
+    await term.echo("Hello", { typing: true, delay: 200 });
+    await term.echo("jQuery", { typing: true, delay: 200 });
+    await term.echo("Terminal", { typing: true, delay: 200 });
+}
+```
+
 ## Low-level API
 
-Low-level API is single method `terminal::typing`:
+Low-level API is a single method `terminal::typing`:
 
 ```javascript
 term.typing(<type>, <delay>, <string>, options);
