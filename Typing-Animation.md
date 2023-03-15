@@ -64,6 +64,8 @@ async function animation() {
 
 See this [CodePen Demo](https://codepen.io/jcubic/pen/OJoZWqa?editors=0010)
 
+This works because internally the animation is using a prompt to show the text during animation, and when the animation finishes the full text is echoed and the prompt is restored to the original value.
+
 ## Low-level API
 
 Low-level API is a single method `terminal::typing`:
