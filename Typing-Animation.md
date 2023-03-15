@@ -47,6 +47,23 @@ async function animation() {
 }
 ```
 
+If you want to execute the sequence of animations when using echo without a newline (newline is set to false), you need to hide the prompt otherwise the prompt will show up in a split second between animations. it will not be visible long enough but it will look odd (the cursor will jump forward and backward between animations). The odd behavior will be visible if you add longer delay between animations.
+
+To fix this issue you can use this code:
+
+```javascript
+async function animation() {
+    const prompt = term.get_prompt();
+    term.set_prompt('');
+    await term.echo("Hello, ", { typing: true, delay: 10, newline: false });
+    await term.echo("jQuery ", { typing: true, delay: 500, newline: false });
+    await term.echo("Terminal", { typing: true, delay: 500 });
+    term.set_prompt(prompt);
+}
+```
+
+See this [CodePen Demo](https://codepen.io/jcubic/pen/OJoZWqa?editors=0010)
+
 ## Low-level API
 
 Low-level API is a single method `terminal::typing`:
