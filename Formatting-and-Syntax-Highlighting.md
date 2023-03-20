@@ -233,7 +233,7 @@ Another useful formatted is upperCase formatter:
 $.terminal.new_formatter(str => str.toUpperCase());
 ```
 
-Everything on the terminal will be uppercase (except default greetings for unknown reasons). See [CodePen demo](https://codepen.io/jcubic/pen/PoddZGQ?editors=0010).
+Everything on the terminal will be uppercase (except default `greetings` that is not affected by formatters). See [CodePen demo](https://codepen.io/jcubic/pen/PoddZGQ?editors=0010).
 
 ### Attribute formatter
 
