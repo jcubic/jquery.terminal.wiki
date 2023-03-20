@@ -227,6 +227,14 @@ Note: one more limitation of formatters is that they are executed on strings bet
 
 If you want to have formatters based on interpreters, like for instance, a *mysql* command that have *SQL* syntax and a *js* command to have *javascript* formatting, etc... then you can create a stack of formatters (stack is the kind of the data structure [more on Wikipedia](https://en.wikipedia.org/wiki/Stack_(abstract_data_type))). An example of how to do that is in [example section on a website](https://terminal.jcubic.pl/examples.php#syntax_highlight).
 
+Another useful formatted is upperCase formatter:
+
+```javascript
+$.terminal.new_formatter(str => str.toUpperCase());
+```
+
+Everything on the terminal will be uppercase (except default greetings for unknown reasons). See [CodePen demo](https://codepen.io/jcubic/pen/PoddZGQ?editors=0010).
+
 ### Attribute formatter
 
 jQuery terminal formatting also supports setting specific attributes using JSON format.
