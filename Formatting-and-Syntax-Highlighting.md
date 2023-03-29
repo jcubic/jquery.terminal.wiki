@@ -457,3 +457,18 @@ $.terminal.new_formatter(function(string, options) {
 ```
 
 Limiting formetter to echo can be useful when you don't want users to type formatting (e.g. XML tags and format the code that is displayed on the terminal), but you may want formatters to be applied everywhere like with syntax highlighting where you want formatters to be in Command line and when you echo the text after you press enter. With formatters target, you have control over where you want your formatters to work.
+
+## Meta property
+Normally when you apply formatters, like Upper Case in one of the previous examples, formatters are applied only for text between formatters, because it can get messy when you try to operate over formatters. But if you write formatter that modify other formatters or just something that don't affect formatters like Upper Case formatter you can use `__meta__` property set to `true`.
+
+Example:
+
+```javascript
+const upper = str => str.toUpperCase()
+upper.__meta__ = true;
+$.terminal.new_formatter(upper);
+
+term.echo('[[;white;]jQuery Terminal] is flexible');
+```
+
+This will print white text "JQUERY TERMINAL" and default "is flexible". Note that the white name will also be uppercase, this doesn't matter in this case because CSS is case insensitive, but it may be problematic when dealing with more complex formatters.
