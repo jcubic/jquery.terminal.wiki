@@ -79,5 +79,41 @@ You can respect user settings and disable cursor animation with this bit of CSS:
 animation-none was added in version 2.33.0.
 The above CSS is the default since version 2.34.0.
 
+## Color Transition
+
+Another cool effect that you can create is color transition. You can create animation of two colors (CSS variables like `--color` or `--background`) and animate them when registering CSS variable as color.
+
+First, add a class to some text:
+
+```javascript
+term.echo('[[;;;item]HELLO]');
+```
+
+```css
+@property --color {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #ccc;
+}
+```
+
+then you can add transition:
+
+```css
+.item {
+    --color: hsl(0deg, 100%, 50%);
+    cursor: pointer;
+    --glow: 1;
+    transition: --color 0.5s linear;
+}
+.item:hover {
+    --color: hsl(180deg, 100%, 50%);
+}
+```
+
+Those `@property` were added to the library in version 2.35.0.
+
+See this [demo](https://codepen.io/jcubic/pen/xxWgWKz?editors=0100).
+
 ## See also
 * [[responsive font size|Mobile-Web-Terminal-and-Responsive-Text#responsive-font-size]]
