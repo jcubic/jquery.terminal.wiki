@@ -12,7 +12,6 @@ Here is example code that on how to use jQuery Terminal in Svelte:
  export const termClass = 'term';
  onMount(() => {
      jQuery(($) => {
-         console.log($(`.${termClass}`));
          $(`.${termClass}`).terminal({
              echo(...args) {
                  this.echo(args.join(' '));
