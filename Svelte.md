@@ -8,7 +8,7 @@ Here is an example code on how to use jQuery Terminal in Svelte:
  import 'jquery.terminal/css/jquery.terminal.min.css'; // include Terminal CSS
 
  jQuery.noConflict(); // you don't need to use this
- terminal(jQuery); // jQuery Terminal exports the main function that needs to be called with an instance of jQuery
+ terminal(window, jQuery); // jQuery Terminal exports the main function that needs to be called with an instance of jQuery
  export let name;
  export const termClass = 'term'; // export class name you can also hardcode the class or id in HTML
  onMount(() => {
