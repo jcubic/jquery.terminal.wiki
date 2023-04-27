@@ -50,5 +50,4 @@ Here is example code that on how to use jQuery Terminal in Svelte:
  }
 </style>
 ```
-
-![Svelte Started with jQuery Terminal](https://user-images.githubusercontent.com/280241/234943594-f9cafb28-80f7-4de4-b50f-839a226ec362.png)
+![Svelte Started with jQuery Terminal](https://user-images.githubusercontent.com/280241/234944104-542cfe7e-e7ec-4974-99dc-a6171270a28a.png)
