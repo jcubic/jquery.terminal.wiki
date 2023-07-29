@@ -79,6 +79,56 @@ You can respect user settings and disable cursor animation with this bit of CSS:
 animation-none was added in version 2.33.0.
 The above CSS is the default since version 2.34.0.
 
+## Custom font
+If you want to use custom font with the library:
+
+```css
+:root {
+    --size: 1.4;
+    --font: msdos;
+}
+@font-face {
+    font-family: msdos;
+    src: url("https://cdn.jsdelivr.net/gh/jcubic/static/assets/dos-vga.ttf");
+}
+```
+
+You need to create dummy element that will force the load of the font:
+
+```css
+.preloader {
+    font-family: msdos;
+}
+.visually-hidden {
+	position: absolute !important;
+	width: 1px !important;
+	height: 1px !important;
+	padding: 0 !important;
+	margin: -1px !important;
+	overflow: hidden !important;
+	clip: rect(0,0,0,0) !important;
+	white-space: nowrap !important;
+	border: 0 !important;
+}
+```
+and use this HTML:
+
+```html
+<div class="preloader visually-hidden">x</div>
+```
+
+and then in JavaScript wait for the all fonts to load:
+
+```javascript
+document.fonts.ready.then(() => {
+    const term = $('body').terminal();
+});
+```
+
+See this [CodePen demo](https://codepen.io/jcubic/pen/abQQYdm) to see this in action
+
+The code was abstracted away in version 2.37.0
+
 ## Color Transition
 
 Another cool effect that you can create is color transition. You can create animation of two colors (CSS variables like `--color` or `--background`) and animate them when registering CSS variable as color.
