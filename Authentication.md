@@ -129,3 +129,7 @@ sysend.on('login', ({ user, token }) => {
    term.autologin(user, token);
 });
 ```
+
+## JWT
+In version 2.37.0 with the introduction of the RPC interceptor (`rpc` option), there is a way to create seamless JWT (access and refresh tokens). The code for the example (both browser and example PHP service) is located in [php-terminal-jwt](https://github.com/jcubic/php-terminal-jwt) repository.
+
