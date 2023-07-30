@@ -23,7 +23,7 @@ $('body').terminal('service.php', {
 
 and JSON-RPC service requires each procedure to have a token as the first argument and validate it. It should throw an error if the token is invalid. When this happens the command will show an error on the terminal. You can use any implementation of JSON-RPC in your server-side language of choice.
 
-## Manual login
+## Login method
 
 You can also specify a function as login, where you can use naive check for the password in JavaScript or call the server to verify the user (you don't need to use JSON-RPC but it requires more code), which is a proper way to do.
 
@@ -46,7 +46,7 @@ and `auth.py` should read JSON as POST data to validate that this is a valid use
 
 Here we use fetch API to send POST request to the server in `auth.py` URI and whatever JSON it returns it will be used as a token, the server needs to return JSON string (texts `"<generated token>"`) or null (false will also work). `auth.py` should read JSON as POST data to validate that this is a valid user and if so generate a token (any value) and save it in a safe place (that can't be accessed from the web).
 
-## Login Command
+## Manual Login Command
 
 If you want to have a prompt like in one of the previous sections (different prompt for login in users and guests) then you can't use the login option because this will not allow using the terminal without login. Instead, you need to create a command that will call the login method.
 
@@ -91,7 +91,7 @@ $(function() {
 });
 ```
 
-Here is alterative version using nested interpreter (`push` method) that you can exit from (with `exit` command or with `CTRL+D`):
+Here is alternative version using a nested interpreter (`push` method) that you can exit from (with `exit` command or with `CTRL+D`):
 
 ```javascript
   $('body').terminal(function(command, term) {
