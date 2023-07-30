@@ -1,6 +1,6 @@
 If you want to restrict the users that can use the terminal, you can use authentication. The way jQuery Terminal implements authentication is using a token. The token is a way to validate if the client and server are the same people. The token is any true value, but ideally, it should be a unique identifier that can be validated on the server. Example result of any hash function like md5 (I think you don't need to worry about collisions in the token, but you can use a more secured hash if you want) on current time saved in a safe place, like the database or a session.
 
-## Automatic login
+## Automatic login command
 
 The simplest way of authentication is `login` option. If you have a JSON-RPC interpreter you can set this option to `true` or stings and it will call the login RPC method or method specified by the option and if RPC returns a truthy value, the best is token hash as string, it
 will log you in the terminal. And from now on each call to the RPC method will have a token as the first argument so each method on the server should check if the token is valid.
