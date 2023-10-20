@@ -35,3 +35,5 @@ console.log(term.get_output_buffer());
 */
 term.clear_buffer();
 ```
+
+See [Codepen demo](https://codepen.io/jcubic/pen/eYxOKvg?editors=0011)
