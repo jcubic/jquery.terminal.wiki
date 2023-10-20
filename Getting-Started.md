@@ -597,4 +597,4 @@ this will be the same as -1.
 If you want to remove last line you can use `term.remove_line(-1)` which is just alias for `term.update(-1, null);`
 
 
-You can Read about more advanced stuff in [[Advanced jQuery Terminal Tutorial]].
+You can Read about more advanced stuff in [[Advanced jQuery Terminal Tutorial]] and check [CodePen collection with demos](https://codepen.io/collection/LPjoaW).
