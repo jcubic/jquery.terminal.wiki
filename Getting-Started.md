@@ -45,6 +45,21 @@ It's the same principle for the CSS file, you can use an URL like:
 https://unpkg.com/jquery.terminal@2.x.x/css/jquery.terminal.min.css
 ```
 
+**NOTE**: unpkg can be a little bit slow. jsDelivr is much faster:
+
+```html
+<script src="https://cdn.jsdelivr.net/npm/jquery.terminal@2.x.x/js/jquery.terminal.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jquery.terminal@2.x.x/css/jquery.terminal.min.css" />
+```
+
+with jsDelivr you can also grab the development version directly from GitHub:
+
+```html
+<script src="https://cdn.jsdelivr.net/gh/jcubic/jquery.terminal@devel/js/jquery.terminal.min.js"></script>
+<link href="https://cdn.jsdelivr.net/gh/jcubic/jquery.terminal@devel/css/jquery.terminal.min.css" rel="stylesheet"/>
+```
+
+
 ## HTML page
 
 A basic HTML page using unpkg.com CDN will look like this
