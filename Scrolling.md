@@ -1,4 +1,4 @@
-The scrollbar is controlled by the JavaScript. This is needed when you want to have [[extensions]] like Less command. But you can turn the control of scroll if you want:
+The scrolling is controlled by the JavaScript. This is needed when you want to have [[extensions]] like Less command. But you can turn the control of scroll if you want:
 
 ```javascript
 $('body').terminal($.noop, {
