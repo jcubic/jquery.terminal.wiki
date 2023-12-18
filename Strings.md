@@ -7,7 +7,7 @@ $('body').terminal({
   }
 }, {
     strings: {
-      ommandNotFound: "Invalid command '%s'!"
+      commandNotFound: "Invalid command '%s'!"
     }
 });
 ```
