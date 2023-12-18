@@ -9,6 +9,7 @@
 9. [[Scrolling]]
 10. [[Extensions]]
 11. [[CSS Style]]
+12. [[Strings]]
 
 **NOTE**: There is a task to create a proper tutorial that will show you step-by-step how to create a Terminal Based Resume. It's tracked in [#801](https://github.com/jcubic/jquery.terminal/issues/801) the plan is to pack all advanced features + more ideas into one big article.
 
