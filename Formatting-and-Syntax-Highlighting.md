@@ -458,7 +458,7 @@ $.terminal.new_formatter(function(string, options) {
 
 Limiting formetter to echo can be useful when you don't want users to type formatting (e.g. XML tags and format the code that is displayed on the terminal), but you may want formatters to be applied everywhere like with syntax highlighting where you want formatters to be in Command line and when you echo the text after you press enter. With formatters target, you have control over where you want your formatters to work.
 
-## Using JSX directly in jQuery Terminal
+## Using JSX in jQuery Terminal
 
 With help from [vhtml project](https://github.com/developit/vhtml/) that renders JSX to string you can use all the power of JSX and don't need to write strings in order to format the output.
 
