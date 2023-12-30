@@ -473,10 +473,10 @@ const term = $('body').terminal({
         this.echo(<white>{ message }</white>);
     }
 }, {
-    greetings: <Greeting/>
+    greetings: <Greetings/>
 });
 
-function Greeting() {
+function Greetings() {
     const url = 'https://terminal.jcubic.pl';
     return (
         <glow>
