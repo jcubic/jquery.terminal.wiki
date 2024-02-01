@@ -4,7 +4,7 @@ To use forms you need to include this file:
 <script src="https://cdn.jsdelivr.net/npm/jquery.terminal/js/forms.js"></script>
 ```
 
-Forms extension provide functions:
+Forms extension provide functions (they all async so they return a promise):
 
 * `$.terminal.forms.form` - this is general tools that execute the other functions based on input data.
 * `$.terminal.forms.checkboxes` - renders terminal checkboxes and allows to pick any number of items, it returns an array.
