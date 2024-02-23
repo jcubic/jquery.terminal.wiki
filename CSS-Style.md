@@ -22,6 +22,20 @@ You can change the size depending on the size of the terminal (browser window) u
 
 See [[Responsive Font Size|Mobile-Web-Terminal-and-Responsive-Text#responsive-font-size]]
 
+## Resize
+
+If you create your terminal as part of the page (not full screen) you may want to add resize (default CSS feature):
+
+```css
+.terminal {
+   resize: both;
+   overflow: hidden;
+}
+```
+
+You can also set `resize` to `vertical` if you resize in one dimension (`horizontal` also works).
+Resize will change the height and/or of the terminal main element and will overwrite any dimension set by the library.
+
 ## Style just the cursor
 
 ```css
