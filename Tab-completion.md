@@ -57,6 +57,28 @@ $('body').terminal(function(command) {
 });
 ```
 
+## Menu autocomplete
+
+You can use menu_autocomplete extension. Include a file:
+
+```
+<script src="https://cdn.jsdelivr.net/npm/jquery.terminal/js/autocomplete_menu.js"></script>
+```
+
+and you can use option: `autocompleteMenu: true,` see this [Demo](https://codepen.io/jcubic/pen/MJyYEx) how it works. type `get` to see the menu.
+
+## History hints
+
+History hints are another type of completion visible in some shells. here is a [PoC demo](https://codepen.io/jcubic/pen/NWmOEQz?editors=0010) using this type of completion.
+
+To see it in action type:
+
+```
+git commit -am 'this is commit'
+```
+
+and then in new command type just `git` it should show hint of last command that have same prefix.
+
 ## Full command completion
 
 if you want to complete part of the word or have different separators like parenthesis. There is a way when you can use full command and return full command as completion. To be able to show just the word you complete you can also change double tab to not show whole commands.
@@ -99,3 +121,4 @@ $('body').terminal(function(command) {
 ```
 
 You can test it in previous link, when you type `(let ((x 10)) (dis` and if you press tab it will complete `display`. And if you type `(begin (string` and press double tab it will give you all function names that start with "string".
+
