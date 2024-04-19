@@ -62,6 +62,8 @@ async function animation() {
 }
 ```
 
+The reason why prompt need to be set to an empty string is because typing animation use prompt internally to add typing effect before the cursor.
+
 See this [CodePen Demo](https://codepen.io/jcubic/pen/OJoZWqa?editors=0010)
 
 This works because internally the animation is using a prompt to show the text during animation, and when the animation finishes the full text is echoed and the prompt is restored to the original value.
