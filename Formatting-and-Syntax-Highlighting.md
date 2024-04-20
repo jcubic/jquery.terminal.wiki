@@ -262,7 +262,7 @@ term.echo('[[;;;;;{"style": "--size: 1.5;letter-spacing: 2px"}]Hello World]');
 
 But using your own formatting is much cleaner and your code looks much better. Especially if you will use this syntax a lot.
 
-By default safe attributes are only `['title', /^aria-/, 'id', /^data-/]`, you can use explicit string as value.
+By default safe attributes are only `['title', 'target', 'rel', /^aria-/, 'id', /^data-/]`, you can use explicit string as value.
 Or using regular expressions.
 
 ### Markdown links
@@ -355,8 +355,33 @@ Using XML formatter is much better because it supports nesting like normal XML s
 
 See [Basic XML formatter demo](https://codepen.io/jcubic/pen/poPZGqe?editors=0110).
 
-in version 2.29.0 xml_formatter supports adding custom tags to the syntax.
+### Adding custom xml tags
+in version 2.29.0 xml_formatter supports adding custom tags to the syntax. You can define new XML tags by adding them to object:
+
+```javascript
+$.terminal.xml_formatter.tags
+```
+
 See [an example of adding `<figlet>` as new XML syntax](https://codepen.io/jcubic/pen/rNmXabx?editors=0010) that can be used with font tag that changes the size of ASCII Art and color tags.
+
+### Overwrite colors
+
+By add new tag that is the same as given color you can change the default clor:
+
+Here is example of adding tag blue:
+
+```javascript
+$.terminal.xml_formatter.tags.blue = (attrs) => {
+   const cls = attrs.class ?? '';
+   return '[[;' + #55f + ';' + cls + ']';
+};
+```
+
+This will alow to use syntax like this:
+
+```javascript
+term.echo('<blue class="command">ls</blue>');
+```
 
 ### Markdown parser
 
