@@ -265,6 +265,8 @@ But using your own formatting is much cleaner and your code looks much better. E
 By default safe attributes are only `['title', 'target', 'rel', /^aria-/, 'id', /^data-/]`, you can use explicit string as value.
 Or using regular expressions.
 
+**NOTE** By using attribute in links, you will remove any default attributes added like `rel` and `target`. So if you want them to be preserved you need to add them yourself.
+
 ### Markdown links
 
 Here is an example of creating markdown links. It doesn't work exactly as in a real markdown parser and may break when using parentheses or brackets but it works most of the time
