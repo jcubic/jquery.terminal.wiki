@@ -383,6 +383,14 @@ This will alow to use syntax like this:
 term.echo('<blue class="command">ls</blue>');
 ```
 
+**NOTE** from version 2.40.0 you can also use any attribute with xml tags, and you no longer have default attributes like with low level formatting:
+
+```html
+<a href="#about" class="command">about</a>
+```
+
+This creates HTML a tag with URL fragment and a given class. You no longer need to worry about `target="_blank"` that open link in a new tab.
+
 ### Markdown parser
 
 Here is [Peggy grammar](https://peggyjs.org/) for creating a simple Markdown parser for jQuery Terminal:
