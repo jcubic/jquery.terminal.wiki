@@ -283,7 +283,7 @@ After adding this you will be able to use links like on GitHub:
 [jQuery Terminal](https://terminal.jcubic.pl/)
 ```
 
-Check this issue [Create markdown demo parser](https://github.com/jcubic/jquery.terminal/issues/827). If you like the idea, add a comment or reaction.
+If you want to go further with Markdown, check [Peggy Grammar for simple Markdown](https://github.com/jcubic/jquery.terminal/wiki/Formatting-and-Syntax-Highlighting#markdown-parser).
 
 ### Image XML formatter
 
