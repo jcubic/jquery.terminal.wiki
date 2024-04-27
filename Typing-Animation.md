@@ -80,13 +80,13 @@ term.typing(<type>, <delay>, <string>, options);
 * there is only one option, `finalize`
 * type is one of the strings: `'prompt'`, `'echo'` or `'enter'`.
 * **prompt** animation as the name suggests is an animation of the prompt and at the end, the prompt is set to the given string.
-* **echo** animation as the name suggests animate the string that is echo into the terminal.
+* **echo** animation as the name suggests, animate the string that is echo into the terminal.
 * **enter** animation is an animation of entering the command and pressing enter, it uses the current prompt as a prefix after the animation starts.
 
 ## Disabling interactive mode
 > This will be improved and it's tracked by issue [#683](https://github.com/jcubic/jquery.terminal/issues/683)
 
-By default, if you run single animation it will display the key down event (that is base for all interactivity).
+By default, if you run single animation, it will disable the key down event (that is a base for all interactivity).
 But if you do a longer animation sequence (e.g. using delay in between animations) you should disable key events yourself.
 The easiest way is to use this pattern:
 
@@ -97,12 +97,12 @@ const term = $('body').terminal(function(command) {
     keydown: () => animation ? false : undefined
 });
 ```
-When the animation starts set:
+When the animation starts, set:
 
 ```javascript
 animation = true;
 ```
-when the animation ends set:
+when the animation ends, set:
 
 ```javascript
 animation = false
