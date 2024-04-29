@@ -43,7 +43,7 @@ You can see how this works in:
 * [Dynamic Layout with ASCII Canvas](https://codepen.io/jcubic/pen/QWqJYJL).
 
 ### Wrapping and formatting that changes the size
-When you use formatted that changes size, example using [[XML Formatting|Formatting-and-Syntax-Highlighting#extension-xml-formatter]] `<font>` tag. You need to divide the cols() by the size factor.
+When you use formatting that changes size, example using [[XML Formatting|Formatting-and-Syntax-Highlighting#extension-xml-formatter]] `<font>` tag. You need to divide the cols() by the size factor.
 
 ```javascript
 const scale = 1.5;
