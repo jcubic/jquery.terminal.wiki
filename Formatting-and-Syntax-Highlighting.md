@@ -149,6 +149,17 @@ or
 from-ansi
 ```
 
+**NOTE**: when using anything ANSI related you should use `ansi` option set to `true`:
+
+```javascript
+term.echo('<ANSI>', {
+  ansi: true
+});
+```
+
+it will remove the empty space between lines when ANSI art is used. The code just add `ansi` class in CSS to containing div.
+This is need for instance when you run [figlet](https://github.com/patorjk/figlet.js/) with any `ANSI` font.
+
 ### Custom Syntax highlighting
 
 You can also create your own formatters (this is how terminal's prism.js works). The low-level mechanism for formatters consists of arrays:
