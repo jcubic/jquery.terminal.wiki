@@ -42,7 +42,7 @@ You can see how this works in:
 * [Responsive Figlet Demo](https://codepen.io/jcubic/pen/jOWvENE).
 * [Dynamic Layout with ASCII Canvas](https://codepen.io/jcubic/pen/QWqJYJL).
 
-### Wrapping and formatted that changes the size
+### Wrapping and formatting that changes the size
 When you use formatted that changes size, example using [[XML Formatting|Formatting-and-Syntax-Highlighting#extension-xml-formatter]] `<font>` tag. You need to divide the cols() by the size factor.
 
 ```javascript
