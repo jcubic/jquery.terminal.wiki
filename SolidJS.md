@@ -55,3 +55,15 @@ function Terminal() {
 ```
 
 into `App.module.css` file
+
+## Solid Start
+
+When using [Solid Start](https://github.com/solidjs/solid-start/) you need to wrap the invocation of the terminal with `isServer` check:
+
+```javascript
+import { isServer } from 'solid-js/web';
+// ...
+if (!isServer) {
+    terminal(window, $);
+}
+```
