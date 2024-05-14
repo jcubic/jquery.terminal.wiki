@@ -506,7 +506,7 @@ Limiting formetter to echo can be useful when you don't want users to type forma
 
 ### Using JSX in jQuery Terminal
 
-With help from [vhtml project](https://github.com/developit/vhtml/) that renders JSX to string you can use all the power of JSX and don't need to write strings in order to format the output.
+With help from [vhtml project](https://github.com/developit/vhtml/) (and a [stringjsx fork](https://github.com/dodoas/stringjsx)) that renders JSX to string you can use all the power of JSX and don't need to write strings in order to format the output.
 
 Here is an example of the code (link to demo below):
 
