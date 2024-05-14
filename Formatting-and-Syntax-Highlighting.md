@@ -477,7 +477,7 @@ The simple way to test this grammar is to copy and paste this grammar into [Pegg
 
 In version 2.18.0 jQuery Terminal allows picking where formatters should be applied:
 
-There are 3 formatting targets **echo** **command** and **prompt**. By default, formatters is applied everywhere but you can
+There are 4 formatting targets **echo** **command** and **prompt** (and new **animation**). By default, formatters is applied everywhere but you can
 control that.
 
 When using regex formatter you can control where formatter should be used:
