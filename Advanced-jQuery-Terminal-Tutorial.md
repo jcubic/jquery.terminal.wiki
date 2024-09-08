@@ -1,15 +1,16 @@
 1. [Interpreter](#interpreter)
-2. [Displaying the content on the terminal](#displaying-the-content-on-the-terminal)
-3. [[Events]]
-4. [[Authentication]]
-5. [[Webpack and Babel]]
-6. [[Shortcuts]]
-7. [[Saving State]]
-8. [[Mobile Web Terminal and Responsive Text]]
-9. [[Scrolling]]
-10. [[Extensions]]
-11. [[CSS Style]]
-12. [[Strings]]
+2. [Canceling Ajax Requests](#canceling-ajax-requests)
+3. [Displaying the content on the terminal](#displaying-the-content-on-the-terminal)
+4. [[Events]]
+5. [[Authentication]]
+6. [[Webpack and Babel]]
+7. [[Shortcuts]]
+8. [[Saving State]]
+9. [[Mobile Web Terminal and Responsive Text]]
+10. [[Scrolling]]
+11. [[Extensions]]
+12. [[CSS Style]]
+13. [[Strings]]
 
 **NOTE**: There is a task to create a proper tutorial that will show you step-by-step how to create a Terminal Based Resume. It's tracked in [#801](https://github.com/jcubic/jquery.terminal/issues/801) the plan is to pack all advanced features + more ideas into one big article.
 
@@ -177,6 +178,78 @@ then you can use automatic completion by adding the option
 ```
 
 Details can be found in [[Tab-completion]] page.
+
+## Canceling AJAX Requests
+
+Since early stage the library canceled AJAX requests (using CTRL+D shortcut) when using jQuery `$.ajax` or `$.get`, but since modern way is to use [fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch), in version 2.43.0 the library added [Abort signals API](https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal).
+
+There are two new methods that return signals cancelable by CTRL+D or with `terminal::abort()`
+
+* `terminal::timeout()`
+* `terminal::signal()`
+
+Here is an example how to use timeout signal, that you can cancel before the timeout with CTRL+D:
+
+```javascript
+$('body').terminal(async () => {
+   const signal = this.timeout(500);
+   const res = await fetch('./api?command=' + encodeURIComponent(command), { signal });
+   const json = await res.json();
+   this.echo(json.result);
+});
+```
+
+When signal is aborted, you will get a red message displayed:
+
+> [Command] Signal timed out
+
+If you want to hide this error message, you can use settings: `errorOnAbort: false`. As with other strings you can also change it, there are two new strings:
+
+* `abortError: 'Abort with CTRL+D'`
+* `timeoutError: 'Signal timed out'`
+
+With `terminal::abort()` you can also provide your own reason to cancel the requests:
+
+```javascript
+term.abort("I want to cancel");
+```
+### Cancel Custom Jobs
+
+If you do any expensive processing, you can also cancel it with signals. For this, you need to implement your code that utilize signals:
+
+```javascript
+function myCoolPromiseAPI(/* …, */ { signal }) {
+  return new Promise((resolve, reject) => {
+    // If the signal is already aborted, immediately throw in order to reject the promise.
+    if (signal.aborted) {
+      reject(signal.reason);
+    }
+
+    // Perform the main purpose of the API
+    // Call resolve(result) when done.
+
+    // Watch for 'abort' signals
+    signal.addEventListener("abort", () => {
+      // Stop the main operation
+      // Reject the promise with the abort reason.
+      reject(signal.reason);
+    });
+  });
+}
+```
+
+The above example is taken from [MDN](https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal#implementing_an_abortable_api).
+
+You can use this code similar to fetch:
+
+```javascript
+$('body').terminal(async () => {
+   const signal = this.signal();
+   const response = await myCoolPromiseAPI(/* …, */ { signal });
+   this.echo(response);
+});
+
+```
 
 ## Displaying the content on the terminal
 
