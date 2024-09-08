@@ -1,10 +1,11 @@
 1. [Interpreter](#interpreter)
-  1.1. [Function](#function)
-  1.2. [String](#string)
-  1.3. [Object](#object)
-  1.4. [Array](#array)
-  1.5. [Completion](#completion)
+   * [Function](#function)
+   * [String](#string)
+   * [Object](#object)
+   * [Array](#array)
+   * [Completion](#completion)
 2. [Canceling Ajax Requests](#canceling-ajax-requests)
+   * [Cancel Custom Jobs](#cancel-custom-jobs)
 3. [Displaying the content on the terminal](#displaying-the-content-on-the-terminal)
 4. [[Events]]
 5. [[Authentication]]
