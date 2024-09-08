@@ -22,6 +22,18 @@ You can change the size depending on the size of the terminal (browser window) u
 
 See [[Responsive Font Size|Mobile-Web-Terminal-and-Responsive-Text#responsive-font-size]]
 
+## Height
+
+From version 2.43.0 (with a fix in 2.43.1) you can use `--rows` CSS variable to set the terminal to the fixed number of rows:
+
+```css
+.terminal {
+    --rows: 25;
+}
+```
+
+The `--cols` was not implemented because it was not possible to set the width and taking scrollbar into account. 
+
 ## Resize
 
 If you create your terminal as part of the page (not full screen) you may want to add resize (default CSS feature):
