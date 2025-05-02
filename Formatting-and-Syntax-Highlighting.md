@@ -221,7 +221,7 @@ So you will not be able to remove any character in the input string.
 To have a correct cursor position, without the above limitations, you need to use the function like this:
 
 ```javascript
-$.terminal.new_formatter(function(string, position) {
+$.terminal.new_formatter(function(string, { position }) {
     return $.terminal.tracking_replace(string, /hello/g, '[[;red;]hello world]', position);
 });
 ```
