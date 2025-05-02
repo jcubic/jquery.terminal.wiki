@@ -556,4 +556,6 @@ $.terminal.new_formatter(upper);
 term.echo('[[;white;]jQuery Terminal] is flexible');
 ```
 
-This will print white text "JQUERY TERMINAL" and default "is flexible". Note that the white name will also be uppercase, this doesn't matter in this case because CSS is case insensitive, but it may be problematic when dealing with more complex formatters.
+This will print white text "JQUERY TERMINAL" and default "IS FLEXIBLE". Note that the white name will also be uppercase, this doesn't matter in this case because CSS is case insensitive, but it may be problematic when dealing with more complex formatters.
+
+See [demo](https://codepen.io/jcubic/pen/QwwmLjX)
