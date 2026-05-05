@@ -559,3 +559,17 @@ term.echo('[[;white;]jQuery Terminal] is flexible');
 This will print white text "JQUERY TERMINAL" and default "IS FLEXIBLE". Note that the white name will also be uppercase, this doesn't matter in this case because CSS is case insensitive, but it may be problematic when dealing with more complex formatters.
 
 See [demo](https://codepen.io/jcubic/pen/QwwmLjX)
+
+### Disabling formatting
+
+If you want to disable formatting completely so you can echo formatting verbatim, you can create a meta formatter that will escape everything:
+
+```javascript
+function no_formatting(str) {
+    return $.terminal.escape_formatting(str);
+}
+
+no_formatting.__meta__ = true;
+
+$.terminal.new_formatter(no_formatting);
+```
